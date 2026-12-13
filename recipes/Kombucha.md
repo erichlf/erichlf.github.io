@@ -12,7 +12,7 @@ permalink: /Recipes/Kombucha/Kombucha/
 sort-key: recipes/Kombucha/Kombucha.org
 description: Kombucha
 keywords: kombucha
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

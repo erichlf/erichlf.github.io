@@ -13,7 +13,7 @@ permalink: /Recipes/SoupAndSalad/MoroccanLentilSoup/
 sort-key: recipes/SoupsAndSalads/MoroccanLentilSoup.org
 description: Moroccan Lentil Soup
 keywords: soup, moroccan
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

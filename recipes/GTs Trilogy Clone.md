@@ -13,7 +13,7 @@ permalink: /Recipes/Kombucha/GTsTrilogyClone/
 sort-key: recipes/Kombucha/GTsTrilogyClone.org
 description: GTs Trilogy Clone
 keywords: kombucha, clone
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

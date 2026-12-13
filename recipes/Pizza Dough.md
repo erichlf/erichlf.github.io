@@ -13,7 +13,7 @@ permalink: /Recipes/Bread/PizzaDough/
 sort-key: recipes/Bread/PizzaDough.org
 description: Pizza Dough
 keywords: bread, italian
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

@@ -12,7 +12,7 @@ permalink: /Recipes/Kombucha/Sahtea/
 sort-key: recipes/Kombucha/Sahtea.org
 description: Sahtea
 keywords: kombucha
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

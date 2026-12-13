@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/Ayib/
 sort-key: recipes/Entrees/Ayid.org
 description: Ayib
 keywords: ethiopian, entree
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

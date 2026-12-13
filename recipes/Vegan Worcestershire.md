@@ -12,7 +12,7 @@ permalink: /Recipes/Sauces/VeganWorcestershire/
 sort-key: recipes/Sauces/VeganWorcestershire.org
 description: Vegan Worcestershire
 keywords: vegan
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients

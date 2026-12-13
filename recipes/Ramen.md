@@ -14,7 +14,7 @@ permalink: /Recipes/Entrees/Ramen/
 sort-key: recipes/Entrees/Ramen.org
 description: Vegan Mushroom Ramen
 keywords: vegan, entree, japanese
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

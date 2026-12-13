@@ -14,7 +14,7 @@ permalink: /Recipes/VeggieMeats/RawHotDogs/
 sort-key: recipes/VeggieMeats/RawHotDogs.org
 description: Raw Hot Dogs
 keywords: vegan, raw, veggie meat
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

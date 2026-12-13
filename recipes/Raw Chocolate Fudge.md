@@ -14,7 +14,7 @@ permalink: /Recipes/Dessert/RawChocolateFudge/
 sort-key: recipes/Dessert/RawChocolateFudge.org
 description: Raw Chocolate Fudge
 keywords: vegan, dessert, raw
-updated: '2022-12-05'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

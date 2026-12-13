@@ -13,7 +13,7 @@ permalink: /Recipes/Breakfast/Crepes/
 sort-key: recipes/Breakfast/Crepes.org
 description: Vegan Crepes
 keywords: vegan, breakfast
-updated: '2022-03-08'
+updated: '2020-08-25'
 ---
 
 ## Ingredients:

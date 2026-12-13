@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/SpicyBlackBeanBurgers/
 sort-key: recipes/Entrees/SpicyBlackBeanBurgers.org
 description: Spicy Black Bean Burgers
 keywords: vegan, entree
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients

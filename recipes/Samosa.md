@@ -14,7 +14,7 @@ permalink: /Recipes/Appetizers/Samosa/
 sort-key: recipes/Appetizers/Samosa.org
 description: Authentic Indian Vegetable Samosa
 keywords: vegan, appetizer, indian
-updated: '2022-03-08'
+updated: '2020-08-25'
 ---
 
 ## Ingredients:

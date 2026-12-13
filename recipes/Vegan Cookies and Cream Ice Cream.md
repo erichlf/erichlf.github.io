@@ -14,7 +14,7 @@ permalink: /Recipes/Dessert/VeganCCIceCream/
 sort-key: recipes/Dessert/VeganCCIceCream.org
 description: Vegan Cookies and Cream Ice Cream
 keywords: vegan, dessert, ice cream
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients

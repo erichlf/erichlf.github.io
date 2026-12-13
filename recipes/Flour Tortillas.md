@@ -14,7 +14,7 @@ permalink: /Recipes/Bread/FlourTortillas/
 sort-key: recipes/Bread/FlourTortillas.org
 description: Soft flour tortillas
 keywords: bread, mexican, vegan
-updated: '2022-03-08'
+updated: '2020-11-18'
 ---
 
 ## Ingredients:

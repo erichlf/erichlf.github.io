@@ -13,7 +13,7 @@ permalink: /Recipes/Bread/EnglishMuffins/
 sort-key: recipes/Bread/EnglishMuffins.org
 description: Basic English Muffin Recipe
 keywords: bread, breakfast
-updated: '2022-03-08'
+updated: '2020-08-25'
 ---
 
 ## Ingredients:

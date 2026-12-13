@@ -13,7 +13,7 @@ permalink: /Recipes/FlaxEgg/
 sort-key: recipes/FlaxEgg.org
 description: Flax Egg
 keywords: vegan, egg substitute
-updated: '2022-03-08'
+updated: '2020-09-12'
 ---
 
 ## Ingredients:

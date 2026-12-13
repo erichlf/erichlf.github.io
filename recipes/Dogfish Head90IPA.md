@@ -14,7 +14,7 @@ permalink: /Recipes/Beer/DogfishHead90IPA/
 sort-key: recipes/Beer/DogfishHead90IPA.org
 description: An Extract Clone of Dogfish Head's 90 Minute IPA
 keywords: beer, ipa, clone, dogfish
-updated: '2022-03-08'
+updated: '2020-08-25'
 ---
 
 ## Ingredients:

@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/SpicyPeanutButterTofu/
 sort-key: recipes/Entrees/SpicyPeanutButterTofu.org
 description: Spicy Peanut Butter Tofu
 keywords: vegan, entree
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

@@ -13,7 +13,7 @@ permalink: /Recipes/Bread/CloudBread/
 sort-key: recipes/Bread/CloudBread.org
 description: Cloud Bread
 keywords: keto, bread
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

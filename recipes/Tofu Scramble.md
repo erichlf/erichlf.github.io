@@ -14,7 +14,7 @@ permalink: /Recipes/Breakfast/TofuScramble/
 sort-key: recipes/Breakfast/TofuScramble.org
 description: Tofu Scramble
 keywords: vegan, breakfast, high protein
-updated: '2022-03-08'
+updated: '2020-08-25'
 ---
 
 ## Ingredients:

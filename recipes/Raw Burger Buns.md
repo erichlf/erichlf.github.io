@@ -14,7 +14,7 @@ permalink: /Recipes/Bread/RawBurgerBuns/
 sort-key: recipes/Bread/RawBurgerBuns.org
 description: Raw Burger Buns
 keywords: vegan, raw, bread
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

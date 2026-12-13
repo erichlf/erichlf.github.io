@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/Butecha/
 sort-key: recipes/Entrees/Butecha.org
 description: Butecha
 keywords: ethiopian, entree
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

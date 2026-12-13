@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/Gomen/
 sort-key: recipes/Entrees/Gomen.org
 description: Gomen
 keywords: ethiopian, entree
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

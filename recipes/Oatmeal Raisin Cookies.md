@@ -13,7 +13,7 @@ permalink: /Recipes/Dessert/OatmealRaisinCookies/
 sort-key: recipes/Dessert/OatmealRaisinCookies.org
 description: Oatmeal Raisin Cookies
 keywords: dessert, cookies
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

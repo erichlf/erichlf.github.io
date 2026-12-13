@@ -12,7 +12,7 @@ permalink: /Recipes/Dessert/ChocolateCake/
 sort-key: recipes/Dessert/ChocolateCake.org
 description: Rich Chocolate Cake
 keywords: dessert
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

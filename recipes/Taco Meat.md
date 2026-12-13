@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/VeggieTacoMeat/
 sort-key: recipes/VeggieMeats/TacoMeat.org
 description: Veggie Taco Meat
 keywords: veggie meat, lation
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

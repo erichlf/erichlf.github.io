@@ -13,7 +13,7 @@ permalink: /Recipes/Dessert/ApfelStreuselKuchen/
 sort-key: recipes/Dessert/ApfelStreuselKuchen.org
 description: Classic German Apfel Streusel Kuchen
 keywords: dessert, german
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

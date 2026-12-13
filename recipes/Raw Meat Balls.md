@@ -14,7 +14,7 @@ permalink: /Recipes/VeggieMeats/RawMeatballs/
 sort-key: recipes/VeggieMeats/RawMeatBalls.org
 description: Raw Meatballs
 keywords: vegan, raw, veggie meat
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

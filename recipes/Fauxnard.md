@@ -12,7 +12,7 @@ permalink: /Recipes/VeggieMeats/Fauxnard/
 sort-key: recipes/VeggieMeats/Fauxnard.org
 description: Fauxnard
 keywords: veggie meat
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

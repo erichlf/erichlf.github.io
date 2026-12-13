@@ -14,7 +14,7 @@ permalink: /Recipes/Entrees/GarlicGnocchi/
 sort-key: recipes/Entrees/GarlicGnocchi.org
 description: Garlic Gnocchi
 keywords: keto, entree, italian
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients

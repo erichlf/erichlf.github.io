@@ -12,7 +12,7 @@ permalink: /Recipes/Entrees/FishChips/
 sort-key: recipes/Entrees/FishChips.org
 description: Veggie Fish and Chips
 keywords: entree
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients

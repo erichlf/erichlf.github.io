@@ -14,7 +14,7 @@ permalink: /Recipes/Sauces/CheddarSauce/
 sort-key: recipes/Sauces/CheddarSauce.org
 description: Cheddar Sauce
 keywords: vegan, raw, sauce
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients

@@ -14,7 +14,7 @@ permalink: /Recipes/Dessert/Sopapillas/
 sort-key: recipes/Dessert/Sopapillas.org
 description: Vegan Sopapillas
 keywords: vegan, dessert, new mexican
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

@@ -12,7 +12,7 @@ permalink: /Recipes/SoupAndSalad/AsianSoup/
 sort-key: recipes/SoupsAndSalads/AsianSoup.org
 description: Asian Soup
 keywords: soup
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

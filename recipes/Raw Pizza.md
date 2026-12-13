@@ -15,7 +15,7 @@ permalink: /Recipes/Entrees/RawPizza/
 sort-key: recipes/Entrees/RawPizza.org
 description: Raw Pizza
 keywords: vegan, raw, entree, italian
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

@@ -13,7 +13,7 @@ permalink: /Recipes/Dessert/ZucchiniBread/
 sort-key: recipes/Dessert/ZucchiniBread.org
 description: Zucchini Bread
 keywords: dessert, bread
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

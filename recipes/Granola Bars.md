@@ -12,7 +12,7 @@ permalink: /Recipes/Dessert/GranolaBars/
 sort-key: recipes/Dessert/GranolaBars.org
 description: Granola Bars
 keywords: dessert
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients

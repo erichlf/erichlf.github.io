@@ -12,7 +12,7 @@ permalink: /Recipes/SoupAndSalad/BlackBeanChili/
 sort-key: recipes/SoupsAndSalads/BlackBeanChili.org
 description: Vegetarian Black Bean Chili
 keywords: tex-mex
-updated: '2022-03-10'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

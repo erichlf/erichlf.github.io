@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/VegetableQuiche/
 sort-key: recipes/Entrees/VegetableQuiche.org
 description: Vegetable Quiche
 keywords: entree, french
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

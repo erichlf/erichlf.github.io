@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/Pizza/
 sort-key: recipes/Entrees/Pizza.org
 description: Pizza
 keywords: entree, italian
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

@@ -14,7 +14,7 @@ permalink: /Recipes/Bread/Biscuits/
 sort-key: recipes/Bread/Biscuits.org
 description: Old fashioned biscuits made vegan
 keywords: vegan, bread, southern
-updated: '2022-03-08'
+updated: '2020-08-25'
 ---
 
 ## Ingredients:

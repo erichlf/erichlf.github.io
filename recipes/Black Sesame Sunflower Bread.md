@@ -14,7 +14,7 @@ permalink: /Recipes/Bread/BlackSesameSunflowerBread/
 sort-key: recipes/Bread/BlackSesameSunflowerBread.org
 description: Black Sesame Sunflower Bread
 keywords: vegan, raw, bread
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

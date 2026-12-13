@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/NutRoast/
 sort-key: recipes/Entrees/NutRoast.org
 description: Vegan Nut Roast
 keywords: vegan, entree
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients

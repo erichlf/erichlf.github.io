@@ -14,7 +14,7 @@ permalink: /Recipes/Entrees/JalapenoBurgers/
 sort-key: recipes/Entrees/JalapenoBurgers.org
 description: Jalapeno Burgers
 keywords: vegan, raw, entree
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

@@ -13,7 +13,7 @@ permalink: /Recipes/Bread/BeerBread/
 sort-key: recipes/Bread/BeerBread.org
 description: Beer Bread
 keywords: bread, beer
-updated: '2022-03-08'
+updated: '2020-08-25'
 ---
 
 ## Ingredients:

@@ -15,7 +15,7 @@ permalink: /Recipes/Sauces/VeganPesto/
 sort-key: recipes/Sauces/VeganPesto.org
 description: Vegan Pesto
 keywords: vegan, raw, sauce, italian
-updated: '2022-03-08'
+updated: '2020-08-26'
 ---
 
 ## Ingredients:

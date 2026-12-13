@@ -4,7 +4,7 @@
     <title>How to Use obsidian-page - That Stuff I Found Along the Way</title>
     <meta charset="utf-8" />
     <meta name="author" content="Erich L Foster" />
-    <meta name="description" content="Building and publishing a static site from an Obsidian vault with obsidian-page" />
+    <meta name="description" content="How I build this site from an Obsidian vault with obsidian-page" />
     <meta name="keywords" content="obsidian, markdown, static site, python" />
     <link rel="stylesheet" href="/media/css/main.css" type="text/css">
     <link rel="stylesheet" href="/media/css/prettify.css" type="text/css">
@@ -32,25 +32,29 @@
 <div>
 <div class="post">
 <h1>How to Use obsidian-page</h1>
-<p>I moved my site off org-page because I stopped writing in org-mode. My notes live in an Obsidian vault now, and I wanted the build step to read that vault directly. <code>obsidian-page</code> is a Python static site generator that does that. It keeps the parts of org-page I cared about: the mustache themes, permalinks, category and tag indexes, the RSS feed, and a publish step that commits generated HTML to a second branch.</p>
-<p>This blog is built with it. The vault is on the <code>source</code> branch of the site repository, and GitHub Actions publishes the HTML to <code>main</code>.</p>
+<p>Note: I am using Linux, and the commands below assume a Unix shell and git.</p>
+<p>This site started on org-page. I wrote posts in org-mode, org-page turned them into HTML, and a second branch held the result. Then I moved my notes to Obsidian. I did not want to keep Emacs around just to publish the site, so I wrote <code>obsidian-page</code>. It reads the vault directly, and the output still uses the org-page themes, URLs, indexes, RSS feed, and two-branch publish flow. This post is built with it.</p>
+<h2 id="the-problem">The Problem:</h2>
+<p>The problem was not rendering Markdown. Plenty of tools do that. The problem was everything around it. I wanted to keep the theme, the <code>/blog/YYYY/MM/DD/title/</code> URLs, the tag and category pages, and the RSS feed. I also wanted the publish step to keep committing the HTML to its own branch, because that is what GitHub Pages was already serving.</p>
+<h2 id="the-fix">The Fix:</h2>
+<p><code>obsidian-page</code> reads the Obsidian vault, renders CommonMark with <code>markdown-it-py</code>, and renders the old mustache themes with <code>chevron</code>. The vault is the only input. There is no org parser in the build.</p>
 <h2 id="install">Install</h2>
-<p>You need Python 3.11 or newer and git. Install the package from the repository:</p>
+<p>It is a Python package, so the first thing to do is install it. You need Python 3.11 or newer and git.</p>
 <pre class="src src-sh">pip install &quot;obsidian-page @ git+https://github.com/erichlf/obsidian-page.git&quot;
 </pre>
-<p>If you work on the tool itself, clone the repository and use <code>uv</code>:</p>
+<p>If you want to work on the tool itself, clone the repository and use <code>uv</code>. That is how I run it:</p>
 <pre class="src src-sh">uv sync
 uv run obsidian-page --help
 </pre>
-<p>There is no Emacs, pandoc, or Node in the runtime path. The renderer is <code>markdown-it-py</code> and the templates are rendered with <code>chevron</code>.</p>
-<h2 id="create-a-site">Create a site</h2>
-<p>Start with the scaffold:</p>
+<p>There is no Emacs, pandoc, or Node in the runtime path.</p>
+<h2 id="create-your-site">Create Your Site:</h2>
+<p>To start a new site run</p>
 <pre class="src src-sh">obsidian-page new-site my-site
 cd my-site
 obsidian-page preview
 </pre>
-<p><code>new-site</code> writes three files: <code>site.toml</code>, <code>index.md</code>, and <code>about.md</code>. The preview command builds the site into a temporary directory and serves it at <a href="http://127.0.0.1:8000/">http://127.0.0.1:8000/</a>, so you can check the result before you write anything else.</p>
-<p>A vault looks like this:</p>
+<p><code>new-site</code> writes a <code>site.toml</code>, an <code>index.md</code>, and an <code>about.md</code>. The preview command builds the site into a temporary directory and serves it at <a href="http://127.0.0.1:8000/">http://127.0.0.1:8000/</a>, so you can see the theme before you write anything.</p>
+<p>Here is the vault layout:</p>
 <pre class="src src-text">my-site/
   site.toml
   index.md
@@ -61,12 +65,12 @@ obsidian-page preview
     Soup.md
   assets/
 </pre>
-<p>Every <code>.md</code> file becomes a page unless it sets <code>share: false</code> or is the <code>README.md</code> at the vault root. <code>index.md</code> publishes to <code>/</code> and <code>about.md</code> to <code>/about/</code>. Every other page writes to its <code>permalink</code>.</p>
-<h2 id="write-a-post">Write a post</h2>
-<p>Let the CLI create the file:</p>
+<p>Every Markdown file becomes a page unless it sets <code>share: false</code> or is the <code>README.md</code> at the root. <code>index.md</code> becomes <code>/</code> and <code>about.md</code> becomes <code>/about/</code>. Everything else goes to its <code>permalink</code>.</p>
+<h2 id="write-a-post">Write a Post:</h2>
+<p>I let the CLI create the file for me.</p>
 <pre class="src src-sh">obsidian-page new blog &quot;My Post&quot;
 </pre>
-<p>That writes <code>blog/My Post.md</code> with frontmatter. The important fields are:</p>
+<p>That writes <code>blog/My Post.md</code> with the frontmatter filled in:</p>
 <pre class="src src-yaml">---
 share: true
 title: My Post
@@ -79,14 +83,15 @@ category: blog
 permalink: /blog/2026/12/13/my-post/
 ---
 </pre>
-<p><code>permalink</code> is the output path. If you leave it out, the build derives one from the category URI template. Pages migrated from org-page keep their original URLs in <code>permalink</code>. <code>date</code> and <code>updated</code> accept an ISO date with an optional weekday, for example <code>2020-08-25 Tue</code>. If you leave out <code>updated</code>, the build uses the file's last git change.</p>
-<p>A few fields are optional but useful. <code>description</code> becomes the RSS summary and meta description. <code>keywords</code> becomes the meta keywords. <code>toc: true</code> adds a table of contents. Tags become tag pages and links in the tag index. If you set <code>share: false</code>, the page stays in the vault and out of the build.</p>
-<p>Write the body in CommonMark. Obsidian syntax also works: <code>[[wikilinks]]</code>, <code>![[embeds]]</code>, <code>==highlight==</code>, <code>%%comments%%</code>, and callouts. Give fenced code blocks a language. The renderer turns them into <code>&lt;pre class=&quot;src src-LANG&quot;&gt;</code> so the theme styles them like org-page did.</p>
-<h2 id="configure-the-site">Configure the site</h2>
-<p><code>site.toml</code> at the vault root holds the site-wide settings:</p>
+<p><code>permalink</code> is where the page will be written. If you leave it out, the build makes one from the category's URI template. The pages I migrated from org-page keep their old URLs in this field, which is why the recipes are still under <code>/Recipes/...</code>.</p>
+<p><code>date</code> and <code>updated</code> take a date like <code>2020-08-25 Tue</code>. The weekday is optional. If you do not set <code>updated</code>, the build uses the last git change to the file.</p>
+<p>There are a few other fields you might want. <code>description</code> becomes the RSS summary and meta description. <code>keywords</code> becomes the meta keywords. <code>toc: true</code> adds a table of contents. Tags become tag pages and links in the tag index. If you set <code>share: false</code>, the file stays in the vault and out of the site.</p>
+<p>The body is CommonMark. Obsidian syntax also works: <code>[[wikilinks]]</code>, <code>![[embeds]]</code>, <code>==highlight==</code>, <code>%%comments%%</code>, and callouts. I always give fenced code blocks a language. They come out as <code>&lt;pre class=&quot;src src-LANG&quot;&gt;</code>, so the old themes still style them.</p>
+<h2 id="configure-the-site">Configure the Site:</h2>
+<p><code>site.toml</code> lives at the root of the vault. The config for this site is longer, but the parts I change most look like this:</p>
 <pre class="src src-toml">[site]
-title = &quot;My Site&quot;
-domain = &quot;https://example.github.io&quot;
+title = &quot;That Stuff I Found Along the Way&quot;
+domain = &quot;https://erichlf.github.io&quot;
 author = &quot;Erich L Foster&quot;
 email = &quot;erichlf AT gmail DOT com&quot;
 theme = &quot;mdo&quot;
@@ -102,23 +107,26 @@ show_comment = true
 [categories.recipes]
 uri_template = &quot;/recipes/%t/&quot;
 category_index = true
+show_meta = true
+show_comment = true
+
+[comments]
+disqus = &quot;erichfoster&quot;
 </pre>
-<p>The <code>uri_template</code> tokens are <code>%y</code> for the four-digit year, <code>%m</code> and <code>%d</code> for month and day, <code>%t</code> for the title slug, and <code>%f</code> for the file name. The bundled themes are <code>emacs_love</code>, <code>kactus</code>, <code>kd_mdo</code>, <code>mdo</code>, <code>phaer</code>, and <code>wy</code>. <code>timezone</code> sets the zone for RSS dates.</p>
-<p>If you want comments, set the Disqus shortname under <code>[comments]</code>:</p>
-<pre class="src src-toml">[comments]
-disqus = &quot;your-shortname&quot;
-</pre>
-<p>Leave it empty to omit the comment thread.</p>
-<h2 id="preview-and-build">Preview and build</h2>
-<p><code>preview</code> is the command you will use most:</p>
+<p>The <code>uri_template</code> tokens are <code>%y</code> for the year, <code>%m</code> and <code>%d</code> for the month and day, <code>%t</code> for the title slug, and <code>%f</code> for the file name. The bundled themes are <code>emacs_love</code>, <code>kactus</code>, <code>kd_mdo</code>, <code>mdo</code>, <code>phaer</code>, and <code>wy</code>. I use <code>mdo</code> because that is what this site used with org-page.</p>
+<p><code>timezone</code> sets the zone for the RSS dates.</p>
+<p>If you do not want comments, leave the Disqus shortname empty.</p>
+<h2 id="preview-and-build">Preview and Build</h2>
+<p><code>preview</code> is the command I use most.</p>
 <pre class="src src-sh">obsidian-page preview
 </pre>
-<p>It rebuilds on every run, so stop it and start it again after an edit. To produce the site for a deploy:</p>
+<p>It rebuilds every time you start it, so stop it and start it again after an edit.</p>
+<p>When I want the files for a deploy, I run</p>
 <pre class="src src-sh">obsidian-page build -o public
 </pre>
-<p><code>build</code> writes the same files as the preview, but to a directory you choose. Add <code>--clean</code> if you want the output directory emptied first.</p>
-<h2 id="publish">Publish</h2>
-<p>The normal publishing path is GitHub Actions. Add this workflow to the vault:</p>
+<p><code>build</code> writes the same files as the preview, but to the directory you give it. <code>--clean</code> empties that directory first.</p>
+<h2 id="publish-your-site">Publish Your Site:</h2>
+<p>I publish with GitHub Actions. I do not like publishing from my laptop, and this way a push to <code>source</code> updates the site. The workflow is</p>
 <pre class="src src-yaml">name: Publish
 
 on:
@@ -146,18 +154,18 @@ jobs:
           git config user.email &quot;41898282+github-actions[bot]@users.noreply.github.com&quot;
           obsidian-page publish --push
 </pre>
-<p>Keep your Markdown on <code>source</code> and let the job write to the HTML branch, which is <code>main</code> in this example. The job always checks out <code>source</code>, so you can also start it by hand from the Actions tab.</p>
-<p>Publishing locally works too, when Actions is unavailable:</p>
-<pre class="src src-sh">obsidian-page publish --push
-</pre>
-<p><code>publish</code> creates a temporary worktree of the HTML branch, rebuilds the entire site there, and commits. It does not switch branches in your working tree. It tracks generated files in <code>.obsidian-page-manifest.json</code> and deletes the ones it generated last time but did not generate this time. Files you keep by hand, such as <code>README</code>, <code>src/</code>, and <code>.github/</code>, are left alone.</p>
-<p>The push is opt-in. Run <code>obsidian-page publish</code> without <code>--push</code> to commit on your local HTML branch, or add <code>--dry-run</code> to see what would change without committing.</p>
-<h2 id="coming-from-org-page">Coming from org-page</h2>
-<p>The repository includes <code>tools/migrate.py</code>, the one-time converter I used for this vault. It reads the old <code>#+URI</code> values from the site repository's git history, converts org bodies to CommonMark, and adds <code>permalink</code>, <code>category</code>, <code>updated</code>, <code>description</code>, and <code>keywords</code> to the frontmatter. Point it at a copy of the vault and the old repository:</p>
+<p>The job checks out <code>source</code>, installs <code>obsidian-page</code>, and runs <code>publish --push</code>. You can also start it from the Actions tab. I keep the workflow on both branches so a manual run works no matter which branch is selected.</p>
+<p><code>publish</code> does the work in a temporary worktree of the HTML branch, so it never switches branches under you. It rebuilds the site, commits the result, and pushes it with <code>--push</code>. It keeps the list of generated files in <code>.obsidian-page-manifest.json</code> so it can remove pages you deleted. Files you keep by hand, such as <code>README</code>, <code>src/</code>, and <code>.github/</code>, are left alone.</p>
+<p>If you need to publish locally, run <code>obsidian-page publish</code> without <code>--push</code>. That commits on your local HTML branch and leaves it there. Add <code>--dry-run</code> to see what would change without committing anything.</p>
+<h2 id="migrating-an-org-page-site">Migrating an org-page Site:</h2>
+<p>I did not want to convert 100 posts by hand, so I added <code>tools/migrate.py</code> to the repository. Clone the repository and run the script. It reads the old <code>#+URI</code> values from the site repository's git history, converts the org bodies to CommonMark, and fills in the frontmatter the build needs. Point it at a copy of the vault and the old repository:</p>
 <pre class="src src-sh">python tools/migrate.py path/to/vault --git-repo path/to/old-site --write
 </pre>
-<p>The migration is a development tool. The build never parses org syntax.</p>
-<p>The source, the command reference, and the theme files are at <a href="https://github.com/erichlf/obsidian-page">https://github.com/erichlf/obsidian-page</a>.</p>
+<p>The migration is a one-time development tool. The build never parses org syntax.</p>
+<p>One thing to know if you do this: the migration uses each recipe's own date, which is the day it was added to the recipes repository, so a recipe shows the day it was added, not the last time I changed it. The blog and about pages use the first commit that added the file.</p>
+<h2 id="conclusions">Conclusions:</h2>
+<p>Moving the site to <code>obsidian-page</code> took Emacs out of the publishing path. The site still looks the same, the recipe and blog links I had already shared still work, and I can write a post in Obsidian and push it. That was the point.</p>
+<p>The source and the full command reference are at <a href="https://github.com/erichlf/obsidian-page">https://github.com/erichlf/obsidian-page</a>.</p>
 
 </div>
 </div>

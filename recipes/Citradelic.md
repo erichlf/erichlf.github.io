@@ -13,7 +13,7 @@ permalink: /Recipes/Kombucha/Citradelic/
 sort-key: recipes/Kombucha/Citradelic.org
 description: Citradelic
 keywords: kombucha, hops
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

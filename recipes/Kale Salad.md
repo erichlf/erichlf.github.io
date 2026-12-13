@@ -12,7 +12,7 @@ permalink: /Recipes/SoupAndSalad/KaleSalad/
 sort-key: recipes/SoupsAndSalads/KaleSalad.org
 description: Kale Salad
 keywords: salad
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients

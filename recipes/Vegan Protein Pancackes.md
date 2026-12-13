@@ -14,7 +14,7 @@ permalink: /Recipes/Breakfast/VeganProteinPancakes/
 sort-key: recipes/Breakfast/VeganProteinPancackes.org
 description: Vegan Protein Pancakes
 keywords: vegan, breakfast, high protein
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

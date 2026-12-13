@@ -14,7 +14,7 @@ permalink: /Recipes/Entrees/TamarindRice/
 sort-key: recipes/Entrees/TamarindRice.org
 description: Tamarind Rice
 keywords: vegan, entree, indian
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

@@ -13,7 +13,7 @@ permalink: /Recipes/SoupAndSalad/Salmorejo/
 sort-key: recipes/SoupsAndSalads/Salmorejo.org
 description: Salmorejo
 keywords: soup, spanish
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

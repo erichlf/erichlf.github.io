@@ -12,7 +12,7 @@ permalink: /Recipes/SoupAndSalad/LentilSoup/
 sort-key: recipes/SoupsAndSalads/LentilSoup.org
 description: Lentil Soup
 keywords: soup
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

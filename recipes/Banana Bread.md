@@ -14,7 +14,7 @@ permalink: /Recipes/Dessert/BananaBread/
 sort-key: recipes/Dessert/BananaBread.org
 description: Vegan Banana Bread
 keywords: vegan, dessert, bread
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

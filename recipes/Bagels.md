@@ -13,7 +13,7 @@ permalink: /Recipes/Bread/Bagels/
 sort-key: recipes/Bread/Bagels.org
 description: Plain Bagels
 keywords: bread, breakfast
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients

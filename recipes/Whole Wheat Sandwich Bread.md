@@ -15,7 +15,7 @@ permalink: /Recipes/Bread/WholeWheatSandwichBread/
 sort-key: recipes/Bread/WholeWheatSandwichBread.org
 description: A soft whole wheat sandwich bread
 keywords: vegan, bread, whole wheat
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

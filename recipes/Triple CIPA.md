@@ -13,7 +13,7 @@ permalink: /Recipes/Beer/TripleCIPA/
 sort-key: recipes/Beer/TripleCIPA.org
 description: An IPA using Cascade, Chinook, and Citra Hops
 keywords: beer, ipa, citra, chinook, cascade
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

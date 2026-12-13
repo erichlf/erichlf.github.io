@@ -13,7 +13,7 @@ permalink: /Recipes/Appetizers/CauliflowerWings/
 sort-key: recipes/Appetizers/CauliflowerWings.org
 description: Cauliflower Wings
 keywords: vegan, appetizer
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

@@ -14,7 +14,7 @@ permalink: /Recipes/VeggieMeats/CoconutBacon/
 sort-key: recipes/VeggieMeats/CoconutBacon.org
 description: Vegan Coconut Bacon
 keywords: vegan, breakfast, veggie meat
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

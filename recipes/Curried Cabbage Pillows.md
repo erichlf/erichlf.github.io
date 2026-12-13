@@ -14,7 +14,7 @@ permalink: /Recipes/Appetizers/CurriedCabbagePillows/
 sort-key: recipes/Appetizers/CurriedCabbagePillows.org
 description: Curried Cabbage Pillows
 keywords: vegan, raw, appetizer
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

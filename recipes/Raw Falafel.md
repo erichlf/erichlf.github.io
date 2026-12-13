@@ -15,7 +15,7 @@ permalink: /Recipes/Appetizers/RawFalafel/
 sort-key: recipes/Appetizers/RawFalafel.org
 description: Raw Falafel
 keywords: vegan, raw, appetizer, middle eastern
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

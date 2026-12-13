@@ -13,7 +13,7 @@ permalink: /Recipes/VeggieMeats/CornedBeefSeitan/
 sort-key: recipes/VeggieMeats/CornedBeefSeitan.org
 description: Vegan Corned Beef Seitan
 keywords: vegan, veggie meat
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

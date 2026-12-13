@@ -12,7 +12,7 @@ permalink: /Recipes/Breakfast/Pancakes/
 sort-key: recipes/Breakfast/Pancakes.org
 description: Pancakes
 keywords: breakfast
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

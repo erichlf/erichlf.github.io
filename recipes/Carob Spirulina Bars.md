@@ -13,7 +13,7 @@ permalink: /Recipes/Dessert/CarobSpirulinaBars/
 sort-key: recipes/Dessert/CarobSpirulinaBars.org
 description: Carob Spirulina Bars
 keywords: vegan, dessert
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

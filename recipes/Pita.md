@@ -13,7 +13,7 @@ permalink: /Recipes/Bread/Pita/
 sort-key: recipes/Bread/Pita.org
 description: An easy pita bread
 keywords: bread, middle eastern
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

@@ -14,7 +14,7 @@ permalink: /Recipes/Appetizers/AvocadoFries/
 sort-key: recipes/Appetizers/AvocadoFries.org
 description: Avocado Fries
 keywords: vegan, raw, appetizer
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

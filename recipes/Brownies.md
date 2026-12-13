@@ -13,7 +13,7 @@ permalink: /Recipes/Dessert/Brownies/
 sort-key: recipes/Dessert/Brownies.org
 description: Fudgy Vegan Brownies
 keywords: vegan, dessert
-updated: '2021-04-22'
+updated: '2022-03-10'
 ---
 
 ## Ingredient:

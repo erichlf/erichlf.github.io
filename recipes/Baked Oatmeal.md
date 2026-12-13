@@ -12,7 +12,7 @@ permalink: /Recipes/Breakfast/BakedOatmeal/
 sort-key: recipes/Breakfast/BakedOatmeal.org
 description: A vegan baked oatmeal with berries
 keywords: vegan
-updated: '2021-03-05'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

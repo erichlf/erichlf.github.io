@@ -13,7 +13,7 @@ permalink: /Recipes/Breakfast/BananaPancakes/
 sort-key: recipes/Breakfast/BananaPancakes.org
 description: Vegan Banana Pancakes
 keywords: vegan, breakfast
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients

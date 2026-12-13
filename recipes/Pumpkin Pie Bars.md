@@ -13,7 +13,7 @@ permalink: /Recipes/Dessert/PumpkinPieBars/
 sort-key: recipes/Dessert/PumpkinPieBars.org
 description: Pumpkin Pie Bars
 keywords: keto, dessert
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

@@ -15,7 +15,7 @@ permalink: /Recipes/Dessert/SourdoughBananaBread/
 sort-key: recipes/Dessert/SourdoughBananaBread.org
 description: Sourdough Banana Bread
 keywords: dessert, sourdough, bread
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

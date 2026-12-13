@@ -14,7 +14,7 @@ permalink: /Recipes/dessert/AppleEmpanadas/
 sort-key: recipes/Dessert/AppleEmpanadas.org
 description: Vegan Apple Empanadas
 keywords: vegan, dessert, mexican
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

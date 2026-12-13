@@ -14,7 +14,7 @@ permalink: /Recipes/Bread/Cornbread/
 sort-key: recipes/Bread/Cornbread.org
 description: Cast iron cornbread that is really yummy
 keywords: bread, southern, vegan
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

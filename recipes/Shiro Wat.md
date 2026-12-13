@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/ShiroWat/
 sort-key: recipes/Entrees/ShiroWat.org
 description: Shiro Wat
 keywords: ethiopian, entree
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients

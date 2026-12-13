@@ -14,7 +14,7 @@ permalink: /Recipes/VeggieMeats/NutPate/
 sort-key: recipes/VeggieMeats/NutPate.org
 description: Nut Pate
 keywords: vegan, raw, veggie meat
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

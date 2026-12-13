@@ -13,7 +13,7 @@ permalink: /Recipes/Sauces/Pesto/
 sort-key: recipes/Sauces/Pesto.org
 description: Pesto
 keywords: sauce, italian
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients

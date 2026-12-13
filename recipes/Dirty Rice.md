@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/DirtyRice/
 sort-key: recipes/Entrees/DirtyRice.org
 description: Dirty Rice
 keywords: vegan, entree
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

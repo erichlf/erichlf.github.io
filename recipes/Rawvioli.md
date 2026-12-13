@@ -15,7 +15,7 @@ permalink: /Recipes/Entrees/Rawvioli/
 sort-key: recipes/Entrees/Rawvioli.org
 description: Rawvioli
 keywords: vegan, raw, entree, italian
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

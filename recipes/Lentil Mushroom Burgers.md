@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/LentilMushroomBurgers/
 sort-key: recipes/Entrees/LentilMushroomBurgers.org
 description: Lentil Mushroom Burgers
 keywords: vegan, entree
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients

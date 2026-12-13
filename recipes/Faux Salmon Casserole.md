@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/FauxSalmonCasserole/
 sort-key: recipes/Entrees/FauxSalmonCasserole.org
 description: Faux Salmon Casserole
 keywords: vegan, raw
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

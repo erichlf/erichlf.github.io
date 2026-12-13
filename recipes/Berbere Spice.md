@@ -12,7 +12,7 @@ permalink: /Recipes/BerbereSpice/
 sort-key: recipes/BerbereSpice.org
 description: Berbere Spice
 keywords: ethiopian
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

@@ -14,7 +14,7 @@ permalink: /Recipes/Appetizers/RawCornChips/
 sort-key: recipes/Appetizers/RawCornChips.org
 description: Raw Corn Chips
 keywords: vegan, raw, appetizer
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

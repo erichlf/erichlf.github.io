@@ -14,7 +14,7 @@ permalink: /Recipes/Appetizers/PotatoSalad/
 sort-key: recipes/Appetizers/PotatoSalad.org
 description: Yummy Vegan Potato Salad
 keywords: vegan, appetizer, bbq
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

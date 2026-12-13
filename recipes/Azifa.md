@@ -13,7 +13,7 @@ permalink: /Recipes/Entrees/Azifa/
 sort-key: recipes/Entrees/Azifa.org
 description: Azifa
 keywords: ethiopian, entree
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

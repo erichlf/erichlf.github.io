@@ -14,7 +14,7 @@ permalink: /Recipes/Bread/SourdoughEnglishMuffins/
 sort-key: recipes/Bread/SourdoughEnglishMuffins.org
 description: Sourdough English Muffins
 keywords: bread, sourdough, breakfast
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

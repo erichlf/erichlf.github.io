@@ -14,7 +14,7 @@ permalink: /Recipes/Bread/GlutenFreeCiabatta/
 sort-key: recipes/Bread/GlutenFreeCiabatta.org
 description: A surprisingly good gluten free ciabatta
 keywords: bread, gluten free, italian
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

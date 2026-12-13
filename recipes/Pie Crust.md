@@ -13,7 +13,7 @@ permalink: /Recipes/Dessert/PieCrust/
 sort-key: recipes/Dessert/PieCrust.org
 description: Vegan Pie Crust
 keywords: vegan, dessert
-updated: '2020-09-27'
+updated: '2022-03-08'
 ---
 
 ## Ingredients:

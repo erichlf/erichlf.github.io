@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <title>How to Use obsidian-page - That Stuff I Found Along the Way</title>
+    <meta charset="utf-8" />
+    <meta name="author" content="Erich L Foster" />
+    <meta name="description" content="Building and publishing a static site from an Obsidian vault with obsidian-page" />
+    <meta name="keywords" content="obsidian, markdown, static site, python" />
+    <link rel="stylesheet" href="/media/css/main.css" type="text/css">
+    <link rel="stylesheet" href="/media/css/prettify.css" type="text/css">
+  </head>
+  <body class="container">
+    <div>
+      <header class="masthead">
+        <h1 class="masthead-title"><a href="/">That Stuff I Found Along the Way</a></h1>
+        <p></p>
+        <ul>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/recipes/">Recipes</a></li>
+          <li><a href="/tags/">Tags</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="https://github.com/erichlf">GitHub</a></li>
+          <li><a href="/rss.xml">RSS</a></li>
+        </ul>
+        <form method="get" id="searchform" action="//www.google.com/search">
+          <input type="text" class="field" name="q" id="s" placeholder="Search">
+          <input type="hidden" name="as_sitesearch" value="erichlf.github.io">
+        </form>
+      </header>
+    </div>
+
+<div>
+<div class="post">
+<h1>How to Use obsidian-page</h1>
+<p>I moved my site off org-page because I stopped writing in org-mode. My notes live in an Obsidian vault now, and I wanted the build step to read that vault directly. <code>obsidian-page</code> is a Python static site generator that does that. It keeps the parts of org-page I cared about: the mustache themes, permalinks, category and tag indexes, the RSS feed, and a publish step that commits generated HTML to a second branch.</p>
+<p>This blog is built with it. The vault is on the <code>source</code> branch of the site repository, and GitHub Actions publishes the HTML to <code>main</code>.</p>
+<h2 id="install">Install</h2>
+<p>You need Python 3.11 or newer and git. Install the package from the repository:</p>
+<pre class="src src-sh">pip install &quot;obsidian-page @ git+https://github.com/erichlf/obsidian-page.git&quot;
+</pre>
+<p>If you work on the tool itself, clone the repository and use <code>uv</code>:</p>
+<pre class="src src-sh">uv sync
+uv run obsidian-page --help
+</pre>
+<p>There is no Emacs, pandoc, or Node in the runtime path. The renderer is <code>markdown-it-py</code> and the templates are rendered with <code>chevron</code>.</p>
+<h2 id="create-a-site">Create a site</h2>
+<p>Start with the scaffold:</p>
+<pre class="src src-sh">obsidian-page new-site my-site
+cd my-site
+obsidian-page preview
+</pre>
+<p><code>new-site</code> writes three files: <code>site.toml</code>, <code>index.md</code>, and <code>about.md</code>. The preview command builds the site into a temporary directory and serves it at <a href="http://127.0.0.1:8000/">http://127.0.0.1:8000/</a>, so you can check the result before you write anything else.</p>
+<p>A vault looks like this:</p>
+<pre class="src src-text">my-site/
+  site.toml
+  index.md
+  about.md
+  blog/
+    My Post.md
+  recipes/
+    Soup.md
+  assets/
+</pre>
+<p>Every <code>.md</code> file becomes a page unless it sets <code>share: false</code> or is the <code>README.md</code> at the vault root. <code>index.md</code> publishes to <code>/</code> and <code>about.md</code> to <code>/about/</code>. Every other page writes to its <code>permalink</code>.</p>
+<h2 id="write-a-post">Write a post</h2>
+<p>Let the CLI create the file:</p>
+<pre class="src src-sh">obsidian-page new blog &quot;My Post&quot;
+</pre>
+<p>That writes <code>blog/My Post.md</code> with frontmatter. The important fields are:</p>
+<pre class="src src-yaml">---
+share: true
+title: My Post
+author: Erich L Foster
+email: erichlf AT gmail DOT com
+date: 2026-12-13
+tags:
+- blog
+category: blog
+permalink: /blog/2026/12/13/my-post/
+---
+</pre>
+<p><code>permalink</code> is the output path. If you leave it out, the build derives one from the category URI template. Pages migrated from org-page keep their original URLs in <code>permalink</code>. <code>date</code> and <code>updated</code> accept an ISO date with an optional weekday, for example <code>2020-08-25 Tue</code>. If you leave out <code>updated</code>, the build uses the file's last git change.</p>
+<p>A few fields are optional but useful. <code>description</code> becomes the RSS summary and meta description. <code>keywords</code> becomes the meta keywords. <code>toc: true</code> adds a table of contents. Tags become tag pages and links in the tag index. If you set <code>share: false</code>, the page stays in the vault and out of the build.</p>
+<p>Write the body in CommonMark. Obsidian syntax also works: <code>[[wikilinks]]</code>, <code>![[embeds]]</code>, <code>==highlight==</code>, <code>%%comments%%</code>, and callouts. Give fenced code blocks a language. The renderer turns them into <code>&lt;pre class=&quot;src src-LANG&quot;&gt;</code> so the theme styles them like org-page did.</p>
+<h2 id="configure-the-site">Configure the site</h2>
+<p><code>site.toml</code> at the vault root holds the site-wide settings:</p>
+<pre class="src src-toml">[site]
+title = &quot;My Site&quot;
+domain = &quot;https://example.github.io&quot;
+author = &quot;Erich L Foster&quot;
+email = &quot;erichlf AT gmail DOT com&quot;
+theme = &quot;mdo&quot;
+default_category = &quot;blog&quot;
+timezone = &quot;America/New_York&quot;
+
+[categories.blog]
+uri_template = &quot;/blog/%y/%m/%d/%t/&quot;
+category_index = true
+show_meta = true
+show_comment = true
+
+[categories.recipes]
+uri_template = &quot;/recipes/%t/&quot;
+category_index = true
+</pre>
+<p>The <code>uri_template</code> tokens are <code>%y</code> for the four-digit year, <code>%m</code> and <code>%d</code> for month and day, <code>%t</code> for the title slug, and <code>%f</code> for the file name. The bundled themes are <code>emacs_love</code>, <code>kactus</code>, <code>kd_mdo</code>, <code>mdo</code>, <code>phaer</code>, and <code>wy</code>. <code>timezone</code> sets the zone for RSS dates.</p>
+<p>If you want comments, set the Disqus shortname under <code>[comments]</code>:</p>
+<pre class="src src-toml">[comments]
+disqus = &quot;your-shortname&quot;
+</pre>
+<p>Leave it empty to omit the comment thread.</p>
+<h2 id="preview-and-build">Preview and build</h2>
+<p><code>preview</code> is the command you will use most:</p>
+<pre class="src src-sh">obsidian-page preview
+</pre>
+<p>It rebuilds on every run, so stop it and start it again after an edit. To produce the site for a deploy:</p>
+<pre class="src src-sh">obsidian-page build -o public
+</pre>
+<p><code>build</code> writes the same files as the preview, but to a directory you choose. Add <code>--clean</code> if you want the output directory emptied first.</p>
+<h2 id="publish">Publish</h2>
+<p>The normal publishing path is GitHub Actions. Add this workflow to the vault:</p>
+<pre class="src src-yaml">name: Publish
+
+on:
+  push:
+    branches: [source]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: source
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: &quot;3.12&quot;
+      - run: pip install &quot;obsidian-page @ git+https://github.com/erichlf/obsidian-page.git&quot;
+      - run: |
+          git config user.name &quot;github-actions[bot]&quot;
+          git config user.email &quot;41898282+github-actions[bot]@users.noreply.github.com&quot;
+          obsidian-page publish --push
+</pre>
+<p>Keep your Markdown on <code>source</code> and let the job write to the HTML branch, which is <code>main</code> in this example. The job always checks out <code>source</code>, so you can also start it by hand from the Actions tab.</p>
+<p>Publishing locally works too, when Actions is unavailable:</p>
+<pre class="src src-sh">obsidian-page publish --push
+</pre>
+<p><code>publish</code> creates a temporary worktree of the HTML branch, rebuilds the entire site there, and commits. It does not switch branches in your working tree. It tracks generated files in <code>.obsidian-page-manifest.json</code> and deletes the ones it generated last time but did not generate this time. Files you keep by hand, such as <code>README</code>, <code>src/</code>, and <code>.github/</code>, are left alone.</p>
+<p>The push is opt-in. Run <code>obsidian-page publish</code> without <code>--push</code> to commit on your local HTML branch, or add <code>--dry-run</code> to see what would change without committing.</p>
+<h2 id="coming-from-org-page">Coming from org-page</h2>
+<p>The repository includes <code>tools/migrate.py</code>, the one-time converter I used for this vault. It reads the old <code>#+URI</code> values from the site repository's git history, converts org bodies to CommonMark, and adds <code>permalink</code>, <code>category</code>, <code>updated</code>, <code>description</code>, and <code>keywords</code> to the frontmatter. Point it at a copy of the vault and the old repository:</p>
+<pre class="src src-sh">python tools/migrate.py path/to/vault --git-repo path/to/old-site --write
+</pre>
+<p>The migration is a development tool. The build never parses org syntax.</p>
+<p>The source, the command reference, and the theme files are at <a href="https://github.com/erichlf/obsidian-page">https://github.com/erichlf/obsidian-page</a>.</p>
+
+</div>
+</div>
+    <div>
+      <div class="post-meta">
+        <span title="post date" class="post-info">2026-12-13</span>
+        <span title="last modification date" class="post-info">2026-12-13</span>
+        <span title="tags" class="post-info"><a href="/tags/obsidian/">obsidian</a>, <a href="/tags/markdown/">markdown</a>, <a href="/tags/static-site/">static-site</a>, <a href="/tags/python/">python</a></span>
+        <span title="author" class="post-info">Erich L Foster</span>
+      </div>
+      <section>
+        <h1>Comments</h1>
+        <div id="disqus_thread"></div>
+        <script type="text/javascript">
+          //var disqus_developer = 1;
+          var disqus_identifier = "/blog/2026/12/13/how-to-use-obsidian-page";
+          var disqus_url = "https://erichlf.github.io/blog/2026/12/13/how-to-use-obsidian-page";
+          var disqus_shortname = 'erichfoster';
+
+          /* * * DON'T EDIT BELOW THIS LINE * * */
+          (function() {
+          var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
+          dsq.src = '//' + disqus_shortname + '.disqus.com/embed.js';
+          (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+          })();
+        </script>
+        <noscript>Please enable JavaScript to view the <a href="//disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+        <a href="//disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+      </section>
+      <script src="//code.jquery.com/jquery-latest.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/prettify/r298/prettify.js"></script>
+      <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+      <script src="/media/js/main.js"></script>
+      <div class="footer">
+        <p>Generated by obsidian-page</p>
+        <p>
+          Copyright &copy; 2012 - <span id="footerYear"></span> <a href="mailto:erichlf AT gmail DOT com">Erich L Foster</a>
+          &nbsp;&nbsp;-&nbsp;&nbsp;
+          Powered by <a href="https://github.com/erichlf/org-page" target="_blank">org-page</a>
+          <script type="text/javascript">document.getElementById("footerYear").innerHTML = (new Date()).getFullYear();</script>
+        </p>
+      </div>
+    </div>
+
+  </body>
+</html>

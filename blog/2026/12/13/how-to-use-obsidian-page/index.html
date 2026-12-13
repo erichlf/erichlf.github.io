@@ -110,12 +110,15 @@ category_index = true
 show_meta = true
 show_comment = true
 
-[comments]
-disqus = &quot;erichfoster&quot;
+[comments.giscus]
+repo = &quot;erichlf/erichlf.github.io&quot;
+repo_id = &quot;MDEwOlJlcG9zaXRvcnkyODg3NzgxNjQ=&quot;
+category = &quot;Announcements&quot;
+category_id = &quot;DIC_kwDOETZntM4DNYUf&quot;
 </pre>
 <p>The <code>uri_template</code> tokens are <code>%y</code> for the year, <code>%m</code> and <code>%d</code> for the month and day, <code>%t</code> for the title slug, and <code>%f</code> for the file name. The bundled themes are <code>emacs_love</code>, <code>kactus</code>, <code>kd_mdo</code>, <code>mdo</code>, <code>phaer</code>, and <code>wy</code>. I use <code>mdo</code> because that is what this site used with org-page.</p>
 <p><code>timezone</code> sets the zone for the RSS dates.</p>
-<p>If you do not want comments, leave the Disqus shortname empty.</p>
+<p>Comments use <a href="https://giscus.app">giscus</a>, which stores them in GitHub Discussions. Enable Discussions on the repo and install the giscus app, then copy the four IDs from giscus.app. Leave the table out to get no comments; the older Disqus hooks still work if you want them instead.</p>
 <h2 id="preview-and-build">Preview and Build</h2>
 <p><code>preview</code> is the command I use most.</p>
 <pre class="src src-sh">obsidian-page preview
@@ -178,22 +181,22 @@ jobs:
       </div>
       <section>
         <h1>Comments</h1>
-        <div id="disqus_thread"></div>
-        <script type="text/javascript">
-          //var disqus_developer = 1;
-          var disqus_identifier = "/blog/2026/12/13/how-to-use-obsidian-page";
-          var disqus_url = "https://erichlf.github.io/blog/2026/12/13/how-to-use-obsidian-page";
-          var disqus_shortname = 'erichfoster';
-
-          /* * * DON'T EDIT BELOW THIS LINE * * */
-          (function() {
-          var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
-          dsq.src = '//' + disqus_shortname + '.disqus.com/embed.js';
-          (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
-          })();
+        <script src="https://giscus.app/client.js"
+                data-repo="erichlf/erichlf.github.io"
+                data-repo-id="MDEwOlJlcG9zaXRvcnkyODg3NzgxNjQ="
+                data-category="Announcements"
+                data-category-id="DIC_kwDOETZntM4DNYUf"
+                data-mapping="pathname"
+                data-strict="0"
+                data-reactions-enabled="1"
+                data-emit-metadata="0"
+                data-input-position="bottom"
+                data-theme="preferred_color_scheme"
+                data-lang="en"
+                data-loading="lazy"
+                crossorigin="anonymous"
+                async>
         </script>
-        <noscript>Please enable JavaScript to view the <a href="//disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
-        <a href="//disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
       </section>
       <script src="//code.jquery.com/jquery-latest.min.js"></script>
       <script src="https://cdnjs.cloudflare.com/ajax/libs/prettify/r298/prettify.js"></script>

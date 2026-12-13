@@ -22,14 +22,6 @@ disqus = ""
 duoshuo = ""
 hashover = false
 
-[comments.giscus]
-repo = "erichlf/erichlf.github.io"
-repo_id = "MDEwOlJlcG9zaXRvcnkyODg3NzgxNjQ="
-category = "Announcements"
-category_id = "DIC_kwDOETZntM4DNYUf"
-mapping = "pathname"
-reactions_enabled = true
-
 [analytics]
 google = ""
 
@@ -37,14 +29,14 @@ google = ""
 uri_template = "/blog/%y/%m/%d/%t/"
 category_index = true
 show_meta = true
-show_comment = true
+show_comment = false
 sort_by = "date"
 
 [categories.recipes]
 uri_template = "/recipes/%t/"
 category_index = true
 show_meta = true
-show_comment = true
+show_comment = false
 sort_by = "date"
 
 [categories.index]

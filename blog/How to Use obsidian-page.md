@@ -123,26 +123,20 @@ timezone = "America/New_York"
 uri_template = "/blog/%y/%m/%d/%t/"
 category_index = true
 show_meta = true
-show_comment = true
+show_comment = false
 
 [categories.recipes]
 uri_template = "/recipes/%t/"
 category_index = true
 show_meta = true
-show_comment = true
-
-[comments.giscus]
-repo = "erichlf/erichlf.github.io"
-repo_id = "MDEwOlJlcG9zaXRvcnkyODg3NzgxNjQ="
-category = "Announcements"
-category_id = "DIC_kwDOETZntM4DNYUf"
+show_comment = false
 ```
 
 The `uri_template` tokens are `%y` for the year, `%m` and `%d` for the month and day, `%t` for the title slug, and `%f` for the file name. The bundled themes are `emacs_love`, `kactus`, `kd_mdo`, `mdo`, `phaer`, and `wy`. I use `mdo` because that is what this site used with org-page.
 
 `timezone` sets the zone for the RSS dates.
 
-Comments use [giscus](https://giscus.app), which stores them in GitHub Discussions. Enable Discussions on the repo and install the giscus app, then copy the four IDs from giscus.app. Leave the table out to get no comments; the older Disqus hooks still work if you want them instead.
+This site has comments off. obsidian-page supports [giscus](https://giscus.app), which stores comments in GitHub Discussions, and the older Disqus hooks. Set `show_comment = true` and add the matching `[comments]` table to turn either one on.
 
 ## Preview and Build
 

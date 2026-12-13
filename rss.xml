@@ -4,79 +4,79 @@
     <title>That Stuff I Found Along the Way</title>
     <link>https://erichlf.github.io</link>
     <description></description>
-    <pubDate>Mon, 05 Dec 2022 14:52:37 EST</pubDate>
-    <lastBuildDate>Mon, 05 Dec 2022 14:52:37 EST</lastBuildDate>
+    <pubDate>Fri, 11 Mar 2022 00:00:00 -0500</pubDate>
+    <lastBuildDate>Fri, 11 Mar 2022 00:00:00 -0500</lastBuildDate>
     <docs>http://www.rssboard.org/rss-specification</docs>
-    <generator>Org-page static site generator (https://github.com/erichlf/org-page)</generator>
-    <item>
-      <title>Raw Chocolate Fudge</title>
-      <link>https://erichlf.github.io/Recipes/Dessert/RawChocolateFudge</link>
-      <description><![CDATA[Raw Chocolate Fudge]]></description>
-      <pubDate>2022-12-05</pubDate>
-      <guid>https://erichlf.github.io/Recipes/Dessert/RawChocolateFudge</guid>
-    </item>
+    <generator>obsidian-page static site generator (https://github.com/erichlf/obsidian-page)</generator>
     <item>
       <title>Vegan Chocolate Pudding</title>
-      <link>https://erichlf.github.io/Recipes/Dessert/VeganChocolatePudding</link>
+      <link>https://erichlf.github.io/Recipes/Dessert/VeganChocolatePudding/</link>
       <description><![CDATA[Easy Vegan Chocolate Pudding]]></description>
-      <pubDate>2022-03-11</pubDate>
-      <guid>https://erichlf.github.io/Recipes/Dessert/VeganChocolatePudding</guid>
-    </item>
-    <item>
-      <title>Fudgy Vegan Brownies</title>
-      <link>https://erichlf.github.io/Recipes/Dessert/Brownies</link>
-      <description><![CDATA[Fudgy Vegan Brownies]]></description>
-      <pubDate>2022-03-10</pubDate>
-      <guid>https://erichlf.github.io/Recipes/Dessert/Brownies</guid>
+      <pubDate>Fri, 11 Mar 2022 00:00:00 -0500</pubDate>
+      <guid>https://erichlf.github.io/Recipes/Dessert/VeganChocolatePudding/</guid>
     </item>
     <item>
       <title>Black Bean Chili</title>
-      <link>https://erichlf.github.io/Recipes/SoupAndSalad/BlackBeanChili</link>
+      <link>https://erichlf.github.io/Recipes/SoupAndSalad/BlackBeanChili/</link>
       <description><![CDATA[Vegetarian Black Bean Chili]]></description>
-      <pubDate>2022-03-10</pubDate>
-      <guid>https://erichlf.github.io/Recipes/SoupAndSalad/BlackBeanChili</guid>
+      <pubDate>Tue, 08 Mar 2022 00:00:00 -0500</pubDate>
+      <guid>https://erichlf.github.io/Recipes/SoupAndSalad/BlackBeanChili/</guid>
     </item>
     <item>
-      <title>Avocado Fries</title>
-      <link>https://erichlf.github.io/Recipes/Appetizers/AvocadoFries</link>
-      <description><![CDATA[Avocado Fries]]></description>
-      <pubDate>2022-03-08</pubDate>
-      <guid>https://erichlf.github.io/Recipes/Appetizers/AvocadoFries</guid>
+      <title>Jambalaya</title>
+      <link>https://erichlf.github.io/Recipes/Entrees/Jambalaya/</link>
+      <description><![CDATA[Creole Vegetarian Jambalaya]]></description>
+      <pubDate>Thu, 28 Oct 2021 00:00:00 -0400</pubDate>
+      <guid>https://erichlf.github.io/Recipes/Entrees/Jambalaya/</guid>
     </item>
     <item>
-      <title>Cauliflower Wings</title>
-      <link>https://erichlf.github.io/Recipes/Appetizers/CauliflowerWings</link>
-      <description><![CDATA[Cauliflower Wings]]></description>
-      <pubDate>2022-03-08</pubDate>
-      <guid>https://erichlf.github.io/Recipes/Appetizers/CauliflowerWings</guid>
+      <title>Fudgy Vegan Brownies</title>
+      <link>https://erichlf.github.io/Recipes/Dessert/Brownies/</link>
+      <description><![CDATA[Fudgy Vegan Brownies]]></description>
+      <pubDate>Thu, 22 Apr 2021 00:00:00 -0400</pubDate>
+      <guid>https://erichlf.github.io/Recipes/Dessert/Brownies/</guid>
     </item>
     <item>
-      <title>Curried Cabbage Pillows</title>
-      <link>https://erichlf.github.io/Recipes/Appetizers/CurriedCabbagePillows</link>
-      <description><![CDATA[Curried Cabbage Pillows]]></description>
-      <pubDate>2022-03-08</pubDate>
-      <guid>https://erichlf.github.io/Recipes/Appetizers/CurriedCabbagePillows</guid>
+      <title>Baked Oatmeal</title>
+      <link>https://erichlf.github.io/Recipes/Breakfast/BakedOatmeal/</link>
+      <description><![CDATA[A vegan baked oatmeal with berries]]></description>
+      <pubDate>Fri, 05 Mar 2021 00:00:00 -0500</pubDate>
+      <guid>https://erichlf.github.io/Recipes/Breakfast/BakedOatmeal/</guid>
     </item>
     <item>
-      <title>Vegan Potato Salad</title>
-      <link>https://erichlf.github.io/Recipes/Appetizers/PotatoSalad</link>
-      <description><![CDATA[Yummy Vegan Potato Salad]]></description>
-      <pubDate>2022-03-08</pubDate>
-      <guid>https://erichlf.github.io/Recipes/Appetizers/PotatoSalad</guid>
+      <title>Speed Up Spacemacs using Emacs as a Daemon</title>
+      <link>https://erichlf.github.io/blog/2020/12/09/speed-up-spacemacs-using-emacs-as-a-daemon/</link>
+      <description><![CDATA[How to speed up Spacemacs using emacs in daemon mode on Ubuntu]]></description>
+      <pubDate>Wed, 09 Dec 2020 00:00:00 -0500</pubDate>
+      <guid>https://erichlf.github.io/blog/2020/12/09/speed-up-spacemacs-using-emacs-as-a-daemon/</guid>
     </item>
     <item>
-      <title>Raw Corn Chips</title>
-      <link>https://erichlf.github.io/Recipes/Appetizers/RawCornChips</link>
-      <description><![CDATA[Raw Corn Chips]]></description>
-      <pubDate>2022-03-08</pubDate>
-      <guid>https://erichlf.github.io/Recipes/Appetizers/RawCornChips</guid>
+      <title>Flour Tortillas</title>
+      <link>https://erichlf.github.io/Recipes/Bread/FlourTortillas/</link>
+      <description><![CDATA[Soft flour tortillas]]></description>
+      <pubDate>Wed, 18 Nov 2020 00:00:00 -0500</pubDate>
+      <guid>https://erichlf.github.io/Recipes/Bread/FlourTortillas/</guid>
     </item>
     <item>
-      <title>Raw Falafel</title>
-      <link>https://erichlf.github.io/Recipes/Appetizers/RawFalafel</link>
-      <description><![CDATA[Raw Falafel]]></description>
-      <pubDate>2022-03-08</pubDate>
-      <guid>https://erichlf.github.io/Recipes/Appetizers/RawFalafel</guid>
+      <title>~git-subrepo~ vs ~git-subtree~</title>
+      <link>https://erichlf.github.io/blog/2020/09/27/using-a-git-subrepo/</link>
+      <description><![CDATA[Simplifying ~git~ workflow using a ~git-subrepo~]]></description>
+      <pubDate>Sun, 27 Sep 2020 00:00:00 -0400</pubDate>
+      <guid>https://erichlf.github.io/blog/2020/09/27/using-a-git-subrepo/</guid>
+    </item>
+    <item>
+      <title>How to Get a Continuous Status from dd</title>
+      <link>https://erichlf.github.io/blog/2020/09/19/how-to-get-a-continuous-status-from-dd/</link>
+      <description><![CDATA[Getting and updating the status of dd in bash]]></description>
+      <pubDate>Sat, 19 Sep 2020 00:00:00 -0400</pubDate>
+      <guid>https://erichlf.github.io/blog/2020/09/19/how-to-get-a-continuous-status-from-dd/</guid>
+    </item>
+    <item>
+      <title>Flax Egg</title>
+      <link>https://erichlf.github.io/Recipes/FlaxEgg/</link>
+      <description><![CDATA[Flax Egg]]></description>
+      <pubDate>Sat, 12 Sep 2020 00:00:00 -0400</pubDate>
+      <guid>https://erichlf.github.io/Recipes/FlaxEgg/</guid>
     </item>
   </channel>
 </rss>

@@ -32,83 +32,52 @@
 <div>
 <div class="post">
 <h1>Speed Up Spacemacs using Emacs as a Daemon</h1>
-
-<div id="outline-container-org0ca1ccc" class="outline-2">
-<h2 id="org0ca1ccc">The Problem:</h2>
-<div class="outline-text-2" id="text-org0ca1ccc">
-<p>
-Spacemacs takes quite a while to load when you have added all sorts of nice modes. I have had other issues
-with multiple emacs open causing issues with my slack setup.
-</p>
-</div>
-</div>
-
-<div id="outline-container-org2adad06" class="outline-2">
-<h2 id="org2adad06">The Fix:</h2>
-<div class="outline-text-2" id="text-org2adad06">
-<p>
-Run spacemacs with emacs in daemon mode.
-</p>
-</div>
-</div>
-
-<div id="outline-container-org115c418" class="outline-2">
-<h2 id="org115c418">How to Run Spacemacs in Daemon Mode on Ubuntu:</h2>
-<div class="outline-text-2" id="text-org115c418">
-<p>
-The cleanest and easiest way to do this is to use <code>systemd</code>. So we will set up them emacs daemon to start
-when a user logs in. To do this we first need to create a user specific systemd folder and then create a unit file for the emacs daemon.
-</p>
-<ol class="org-ol">
+<h2 id="the-problem">The Problem:</h2>
+<p>Spacemacs takes quite a while to load when you have added all sorts of nice modes. I have had other issues
+with multiple emacs open causing issues with my slack setup.</p>
+<h2 id="the-fix">The Fix:</h2>
+<p>Run spacemacs with emacs in daemon mode.</p>
+<h2 id="how-to-run-spacemacs-in-daemon-mode-on-ubuntu">How to Run Spacemacs in Daemon Mode on Ubuntu:</h2>
+<p>The cleanest and easiest way to do this is to use <code>systemd</code>. So we will set up them emacs daemon to start
+when a user logs in. To do this we first need to create a user specific systemd folder and then create a unit file for the emacs daemon.</p>
+<ol>
 <li><code>mkdir $HOME/.config/systemd/user</code></li>
-<li><p>
-Then add the following to the unit file at <code>$HOME/.config/systemd/user/emacs.service</code>
-</p>
-<pre class="example">
-[Unit]
+<li>
+<p>Then add the following to the unit file at <code>$HOME/.config/systemd/user/emacs.service</code></p>
+<pre class="src src-">[Unit]
 Description=Emacs text editor
 Documentation=info:emacs man:emacs(1) https://gnu.org/software/emacs/
 
 [Service]
 Type=simple
 ExecStart=/usr/bin/emacs --fg-daemon
-ExecStop=/usr/bin/emacsclient --eval "(kill-emacs)"
+ExecStop=/usr/bin/emacsclient --eval &quot;(kill-emacs)&quot;
 Environment=SSH_AUTH_SOCK=%t/keyring/ssh
 Restart=on-failure
 
 [Install]
 WantedBy=default.target
-</pre></li>
+</pre>
+</li>
 <li>Now you can go ahead and run the daemon:
 <code>systemd --user enable --now emacs</code></li>
 </ol>
-
-<p>
-If you wanted you could leave it at that and then just run emacs using <code>emacsclient -c -a emacs</code>. This will
+<p>If you wanted you could leave it at that and then just run emacs using <code>emacsclient -c -a emacs</code>. This will
 create a new frame and if the emacs daemon isn't running it will use emacs. If you don't want to run emacs
 in a new frame just use <code>-t</code> instead of <code>-c</code>. However, no one really wants to run that every time you want
-to edit a file.
-</p>
-
-<p>
-To address this issue the first thing to do would be to add the following to your <code>.bashrc</code>
-</p>
-<div class="org-src-container">
+to edit a file.</p>
+<p>To address this issue the first thing to do would be to add the following to your <code>.bashrc</code></p>
 <pre class="src src-bash">alias emacs='emacsclient -t -a emacs'
 export EDITOR='emacsclient -t -a emacs'
 export VISUAL='emacsclient -c -a emacs'
 </pre>
-</div>
-<p>
-Next we will add a desktop file for emacsclient at <code>$HOME/.local/share/application/emacsclient.desktop</code> containing
-</p>
-<pre class="example">
-[Desktop Entry]
+<p>Next we will add a desktop file for emacsclient at <code>$HOME/.local/share/application/emacsclient.desktop</code> containing</p>
+<pre class="src src-">[Desktop Entry]
 Name=Emacs (Client)
 GenericName=Text Editor
 Comment=Edit text
 MimeType=text/english;text/plain;text/x-makefile;text/x-c++hdr;text/x-c++src;text/x-chdr;text/x-csrc;text/x-java;text/x-moc;text/x-pascal;text/x-tcl;text/x-tex;application/x-shellscript;text/x-c;text/x-c++;
-Exec=emacsclient -c -a "emacs" %F
+Exec=emacsclient -c -a &quot;emacs&quot; %F
 Icon=emacs
 Type=Application
 Terminal=false
@@ -116,13 +85,8 @@ Categories=Development;TextEditor;Utility;
 StartupWMClass=Emacs
 Keywords=Text;Editor;
 </pre>
-
-<p>
-One thing to be sure of after all this is that any special fonts are install system wide. To do this place
-the otf files in <code>/usr/local/share/fonts</code> and then run <code>fc-cache -f</code>.
-</p>
-</div>
-</div>
+<p>One thing to be sure of after all this is that any special fonts are install system wide. To do this place
+the otf files in <code>/usr/local/share/fonts</code> and then run <code>fc-cache -f</code>.</p>
 
 </div>
 </div>
@@ -139,8 +103,9 @@ the otf files in <code>/usr/local/share/fonts</code> and then run <code>fc-cache
         <script type="text/javascript">
           //var disqus_developer = 1;
           var disqus_identifier = "/blog/2020/12/09/speed-up-spacemacs-using-emacs-as-a-daemon";
-          var disqus_url = "https://erichlf.github.io/blog/2020/12/09/speed-up-spacemacs-using-emacs-as-a-daemon";
+          var disqus_url = "https://erichlf.github.io/blog/2020/12/09/speed-up-spacemacs-using-emacs-as-a-daemon/";
           var disqus_shortname = 'erichfoster';
+
           /* * * DON'T EDIT BELOW THIS LINE * * */
           (function() {
           var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
@@ -156,9 +121,9 @@ the otf files in <code>/usr/local/share/fonts</code> and then run <code>fc-cache
       <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
       <script src="/media/js/main.js"></script>
       <div class="footer">
-        <p>Generated by <a href="http://www.gnu.org/software/emacs/">Emacs</a> 29.x (<a href="http://orgmode.org">Org mode</a> 9.x)</p>
+        <p>Generated by obsidian-page</p>
         <p>
-          Copyright &copy; 2012 - <span id="footerYear"></span> <a href="mailto:">Erich L Foster</a>
+          Copyright &copy; 2012 - <span id="footerYear"></span> <a href="mailto:erichlf AT gmail DOT com">Erich L Foster</a>
           &nbsp;&nbsp;-&nbsp;&nbsp;
           Powered by <a href="https://github.com/erichlf/org-page" target="_blank">org-page</a>
           <script type="text/javascript">document.getElementById("footerYear").innerHTML = (new Date()).getFullYear();</script>

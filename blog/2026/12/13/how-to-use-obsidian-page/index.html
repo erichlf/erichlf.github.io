@@ -102,23 +102,17 @@ timezone = &quot;America/New_York&quot;
 uri_template = &quot;/blog/%y/%m/%d/%t/&quot;
 category_index = true
 show_meta = true
-show_comment = true
+show_comment = false
 
 [categories.recipes]
 uri_template = &quot;/recipes/%t/&quot;
 category_index = true
 show_meta = true
-show_comment = true
-
-[comments.giscus]
-repo = &quot;erichlf/erichlf.github.io&quot;
-repo_id = &quot;MDEwOlJlcG9zaXRvcnkyODg3NzgxNjQ=&quot;
-category = &quot;Announcements&quot;
-category_id = &quot;DIC_kwDOETZntM4DNYUf&quot;
+show_comment = false
 </pre>
 <p>The <code>uri_template</code> tokens are <code>%y</code> for the year, <code>%m</code> and <code>%d</code> for the month and day, <code>%t</code> for the title slug, and <code>%f</code> for the file name. The bundled themes are <code>emacs_love</code>, <code>kactus</code>, <code>kd_mdo</code>, <code>mdo</code>, <code>phaer</code>, and <code>wy</code>. I use <code>mdo</code> because that is what this site used with org-page.</p>
 <p><code>timezone</code> sets the zone for the RSS dates.</p>
-<p>Comments use <a href="https://giscus.app">giscus</a>, which stores them in GitHub Discussions. Enable Discussions on the repo and install the giscus app, then copy the four IDs from giscus.app. Leave the table out to get no comments; the older Disqus hooks still work if you want them instead.</p>
+<p>This site has comments off. obsidian-page supports <a href="https://giscus.app">giscus</a>, which stores comments in GitHub Discussions, and the older Disqus hooks. Set <code>show_comment = true</code> and add the matching <code>[comments]</code> table to turn either one on.</p>
 <h2 id="preview-and-build">Preview and Build</h2>
 <p><code>preview</code> is the command I use most.</p>
 <pre class="src src-sh">obsidian-page preview
@@ -179,25 +173,6 @@ jobs:
         <span title="tags" class="post-info"><a href="/tags/obsidian/">obsidian</a>, <a href="/tags/markdown/">markdown</a>, <a href="/tags/static-site/">static-site</a>, <a href="/tags/python/">python</a></span>
         <span title="author" class="post-info">Erich L Foster</span>
       </div>
-      <section>
-        <h1>Comments</h1>
-        <script src="https://giscus.app/client.js"
-                data-repo="erichlf/erichlf.github.io"
-                data-repo-id="MDEwOlJlcG9zaXRvcnkyODg3NzgxNjQ="
-                data-category="Announcements"
-                data-category-id="DIC_kwDOETZntM4DNYUf"
-                data-mapping="pathname"
-                data-strict="0"
-                data-reactions-enabled="1"
-                data-emit-metadata="0"
-                data-input-position="bottom"
-                data-theme="preferred_color_scheme"
-                data-lang="en"
-                data-loading="lazy"
-                crossorigin="anonymous"
-                async>
-        </script>
-      </section>
       <script src="//code.jquery.com/jquery-latest.min.js"></script>
       <script src="https://cdnjs.cloudflare.com/ajax/libs/prettify/r298/prettify.js"></script>
       <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>

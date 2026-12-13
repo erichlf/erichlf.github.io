@@ -5,13 +5,20 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - vegan
-  - raw
-  - sauce
+- recipes
+- vegan
+- raw
+- sauce
+category: recipes
+permalink: /Recipes/Sauces/CheddarSauce/
+sort-key: recipes/Sauces/CheddarSauce.org
+description: Cheddar Sauce
+keywords: vegan, raw, sauce
+updated: '2020-09-27'
 ---
-Cheddar Sauce
-* Ingredients
+
+## Ingredients
+
 1/2 Red Bell Pepper
 1/4 C Water
 1 C Raw Cashews
@@ -22,6 +29,7 @@ Cheddar Sauce
 1 Clove Garlic
 2 T Lemon Juice
 
-* Method:
+## Method:
+
 1. Blend until creamy.
-2. Add more water if it is too thick.
+1. Add more water if it is too thick.

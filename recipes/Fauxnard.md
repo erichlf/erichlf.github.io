@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-veggie meat
+- recipes
+- veggie meat
+category: recipes
+permalink: /Recipes/VeggieMeats/Fauxnard/
+sort-key: recipes/VeggieMeats/Fauxnard.org
+description: Fauxnard
+keywords: veggie meat
+updated: '2020-09-27'
 ---
-Fauxnard
-* Ingredients:
+
+## Ingredients:
+
 - 100 g Almonds (chopped, preferably peeled and roasted)
 - 150 ml Grated Parmesan
 - 150 ml Bread Crumbs
@@ -17,7 +24,8 @@ Fauxnard
 - 3 Eggs
 - Salt and Pepper (to taste)
 
-* Method:
+## Method:
+
 1. Mix all ingredients together.
-2. Boil the "meat" balls in broth for 5 minutes.
-3. Fry in oil.
+1. Boil the "meat" balls in broth for 5 minutes.
+1. Fry in oil.

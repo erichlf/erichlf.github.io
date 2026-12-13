@@ -5,14 +5,21 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - vegan
-  - raw
-  - veggie-meat
-  - mexican
+- recipes
+- vegan
+- raw
+- veggie meat
+- mexican
+category: recipes
+permalink: /Recipes/VeggieMeats/RawTacoMeat/
+sort-key: recipes/VeggieMeats/RawTacoMeat.org
+description: Raw Taco Meat
+keywords: vegan, raw, veggie meat, mexican
+updated: '2020-09-27'
 ---
-Raw Taco Meat
-* Ingredients:
+
+## Ingredients:
+
 - 1 1/2 C Walnuts
 - 1 1/2 tsp Cumin Powder
 - 3/4 tsp Coriander
@@ -20,5 +27,6 @@ Raw Taco Meat
 - 1/2 tsp Cayenne
 - Cilantro (to taste)
 
-* Method:
+## Method:
+
 1. Blend all ingredients in blender until desired texture is achieved.

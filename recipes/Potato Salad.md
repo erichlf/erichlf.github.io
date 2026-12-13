@@ -5,13 +5,20 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-25 Tue
 tags:
-  - recipes
-  - vegan
-  - appetizer
-  - bbq
+- recipes
+- vegan
+- appetizer
+- bbq
+category: recipes
+permalink: /Recipes/Appetizers/PotatoSalad/
+sort-key: recipes/Appetizers/PotatoSalad.org
+description: Yummy Vegan Potato Salad
+keywords: vegan, appetizer, bbq
+updated: '2020-09-27'
 ---
-Yummy Vegan Potato Salad
-* Ingredients:
+
+## Ingredients:
+
 - 2 Medium Russet Potatoes (pealed and diced)
 - 1/4 C Veganaise
 - 1 T Mustard
@@ -20,7 +27,8 @@ Yummy Vegan Potato Salad
 - 1/2 tsp Dill
 - Garlic Powder to taste
 
-* Method:
+## Method:
+
 1. Boil potatoes in salted water.
-2. Let potatoes cool to room temperature.
-3. In medium bowl mix all ingredients together.
+1. Let potatoes cool to room temperature.
+1. In medium bowl mix all ingredients together.

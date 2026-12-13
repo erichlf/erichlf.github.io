@@ -5,14 +5,20 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - vegan
-  - raw
-  - appetizer
+- recipes
+- vegan
+- raw
+- appetizer
+category: recipes
+permalink: /Recipes/Appetizers/AvocadoFries/
+sort-key: recipes/Appetizers/AvocadoFries.org
+description: Avocado Fries
+keywords: vegan, raw, appetizer
+updated: '2020-09-27'
 ---
-Avocado Fries
 
-* Ingredients:
+## Ingredients:
+
 - 3 Avocados
 - 1/2 C Flax Seeds (ground)
 - 1-2 tsp Garlic Powder
@@ -20,8 +26,9 @@ Avocado Fries
 - 1 tsp Oregano
 - 1 T Nutritional Yeast
 
-* Method:
+## Method:
+
 1. Slice avocado into 1/4-1/2 inch strips.
-2. Mix dry ingredients to make a flax breading.
-3. Roll the avocado in a flax breading.
-4. Dehydrate the avocado slices for about an hour.
+1. Mix dry ingredients to make a flax breading.
+1. Roll the avocado in a flax breading.
+1. Dehydrate the avocado slices for about an hour.

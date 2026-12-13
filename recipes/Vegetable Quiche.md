@@ -5,13 +5,21 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - entree
-  - french
+- recipes
+- entree
+- french
+category: recipes
+permalink: /Recipes/Entrees/VegetableQuiche/
+sort-key: recipes/Entrees/VegetableQuiche.org
+description: Vegetable Quiche
+keywords: entree, french
+updated: '2020-09-27'
 ---
-Vegetable Quiche
-* Ingredients:
-** Crust:
+
+## Ingredients:
+
+### Crust:
+
 - 1 1/4 C Flour
 - 1 T Sugar
 - 1/4 tsp Salt
@@ -19,7 +27,8 @@ Vegetable Quiche
 - 1/4 C Crisco
 - 4 T Ice Cold Water
 
-** Filling:
+### Filling:
+
 - Olive Oil for Sauteing
 - 1 Small Onion (diced)
 - 1 Clove Garlic (minced)
@@ -31,31 +40,37 @@ Vegetable Quiche
 - 1 1/2 C Shredded Cheddar
 - 1/4 C Grated Parmesan
 
-** Custard:
+### Custard:
+
 - 5 Eggs
 - 1/4 C Milk
 
-* Method:
-** Crust:
+## Method:
+
+### Crust:
+
 1. Mix dry ingredient together.
-2. Cut in cold butter until mixture forms little balls
-3. Do the same for the crisco.
-4. Now add water a table spoon at a time, until a dough ball forms.
-5. Place in refrigerator for 10 minutes.
+1. Cut in cold butter until mixture forms little balls
+1. Do the same for the crisco.
+1. Now add water a table spoon at a time, until a dough ball forms.
+1. Place in refrigerator for 10 minutes.
 
-** Filling:
+### Filling:
+
 1. Saute onions and garlic until the onions become tanslucent.
-3. Add peppers, tomato, mushrooms, and broccoli and saute until veggies become tender.
+1. Add peppers, tomato, mushrooms, and broccoli and saute until veggies become tender.
 
-** Custard:
+### Custard:
+
 1. Wisk together eggs and milk.
 
-** Combine:
+### Combine:
+
 1. Preheat oven to 450F.
-2. Roll out pie crust and place in pie tin.
-3. Bake covered with tinfoil and held down with weights (or dried beans) at 450F for 5 minutes.
-4. Remove tinfoil and bake for another 5 minutes.
-5. Remove from oven and reduce temp to 350F.
-6. Place veggies in crust and spread cheese over top of veggies.
-7. Pour the custard mixture over veggies
-8. Bake for 30-40 minutes
+1. Roll out pie crust and place in pie tin.
+1. Bake covered with tinfoil and held down with weights (or dried beans) at 450F for 5 minutes.
+1. Remove tinfoil and bake for another 5 minutes.
+1. Remove from oven and reduce temp to 350F.
+1. Place veggies in crust and spread cheese over top of veggies.
+1. Pour the custard mixture over veggies
+1. Bake for 30-40 minutes

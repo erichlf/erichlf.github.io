@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - soup
+- recipes
+- soup
+category: recipes
+permalink: /Recipes/SoupAndSalad/LentilSoup/
+sort-key: recipes/SoupsAndSalads/LentilSoup.org
+description: Lentil Soup
+keywords: soup
+updated: '2020-09-27'
 ---
-Lentil Soup
-* Ingredients:
+
+## Ingredients:
+
 - 2 C green lentils (rinsed)
 - 7 C water
 - 14 Oz Mirepoix
@@ -25,10 +32,11 @@ Lentil Soup
 - salt (to taste)
 - 2 tsp Red Wine Vinegar
 
-* Method:
+## Method:
+
 1. Place lentils, water, and next 7 ingredients into large pot.
-2. Bring to a boil.
-3. Stir well, cover pot, and cook over low heat until lentils are tender, about an hour.
-4. Add tomatoes, pepper, and salts.
-5. Cook uncovered for at least 15 minutes, adding more water if it seems to thick, and stirring often.
-6. Stir in vinegar just before serving.
+1. Bring to a boil.
+1. Stir well, cover pot, and cook over low heat until lentils are tender, about an hour.
+1. Add tomatoes, pepper, and salts.
+1. Cook uncovered for at least 15 minutes, adding more water if it seems to thick, and stirring often.
+1. Stir in vinegar just before serving.

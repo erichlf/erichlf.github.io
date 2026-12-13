@@ -5,13 +5,20 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - vegan
-  - raw
-  - veggie-meat
+- recipes
+- vegan
+- raw
+- veggie meat
+category: recipes
+permalink: /Recipes/VeggieMeats/RawHotDogs/
+sort-key: recipes/VeggieMeats/RawHotDogs.org
+description: Raw Hot Dogs
+keywords: vegan, raw, veggie meat
+updated: '2020-09-27'
 ---
-Raw Hot Dogs
-* Ingredients:
+
+## Ingredients:
+
 - 1 1/2 C Walnuts
 - 1/4 Onion
 - 1/4 Beet
@@ -26,9 +33,10 @@ Raw Hot Dogs
 - 1/2 tsp Smoked Paprika
 - dash Cayenne Pepper
 
-* Method:
+## Method:
+
 1. Blend all ingredients in food processor until smooth.
-2. Form dough into hot dog shapes on line dehydrator tray.
-3. Dehydrate 105 about 4 hrs.
-4. Flip onto grid dehydrate until hot dogs are textured to your liking.
-5. Roll lightly into shape.
+1. Form dough into hot dog shapes on line dehydrator tray.
+1. Dehydrate 105 about 4 hrs.
+1. Flip onto grid dehydrate until hot dogs are textured to your liking.
+1. Roll lightly into shape.

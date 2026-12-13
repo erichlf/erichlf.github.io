@@ -5,12 +5,19 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - vegan
-veggie meat
+- recipes
+- vegan
+- veggie meat
+category: recipes
+permalink: /Recipes/VeggieMeats/CornedBeefSeitan/
+sort-key: recipes/VeggieMeats/CornedBeefSeitan.org
+description: Vegan Corned Beef Seitan
+keywords: vegan, veggie meat
+updated: '2020-09-27'
 ---
-Vegan Corned Beef Seitan
-* Ingredients:
+
+## Ingredients:
+
 - 1 1/4 C Wheat Gluten
 - 1/2 T Mustard
 - 1/2 T Pepper
@@ -28,14 +35,15 @@ Vegan Corned Beef Seitan
 - 1 T Brown Sugar
 - 1 T Tomato Paste
 
-* Method:
+## Method:
+
 1. Preheat oven to 325 F.
-2. In a small bowl, mix together dry ingredients, wheat gluten through allspice.
-3. In a medium bowl, mix together remaining ingredients.
-4. Combine the wet and dry mixtures together until well-blended.
-5. Knead the mixture for a minute or two to condition the gluten.
-6. Shape dough into a 9-10″ log and roll tightly (double-roll, if you have to!) in aluminum foil, twisting
+1. In a small bowl, mix together dry ingredients, wheat gluten through allspice.
+1. In a medium bowl, mix together remaining ingredients.
+1. Combine the wet and dry mixtures together until well-blended.
+1. Knead the mixture for a minute or two to condition the gluten.
+1. Shape dough into a 9-10″ log and roll tightly (double-roll, if you have to!) in aluminum foil, twisting
    the ends to seal.
-7. Bake for an hour and 15 minutes.
-8. Let cool fully.
-9. slice, and serve.
+1. Bake for an hour and 15 minutes.
+1. Let cool fully.
+1. slice, and serve.

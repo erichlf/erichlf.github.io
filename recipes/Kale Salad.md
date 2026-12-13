@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - salad
+- recipes
+- salad
+category: recipes
+permalink: /Recipes/SoupAndSalad/KaleSalad/
+sort-key: recipes/SoupsAndSalads/KaleSalad.org
+description: Kale Salad
+keywords: salad
+updated: '2020-09-27'
 ---
-Kale Salad
-* Ingredients
+
+## Ingredients
+
 - Kale
 - Balsamic Vinegar
 - Olive Oil
@@ -18,6 +25,7 @@ Kale Salad
 - Sesame Seeds
 - Raisins
 
-* Method:
+## Method:
+
 1. Whisk the oil and vinegar to emulsify and let it sit with the garlic and ginger for a little while.
-2. Toss all ingredients together.
+1. Toss all ingredients together.

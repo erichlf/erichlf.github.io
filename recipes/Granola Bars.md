@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - dessert
+- recipes
+- dessert
+category: recipes
+permalink: /Recipes/Dessert/GranolaBars/
+sort-key: recipes/Dessert/GranolaBars.org
+description: Granola Bars
+keywords: dessert
+updated: '2020-09-27'
 ---
-Granola Bars
-* Ingredients
+
+## Ingredients
+
 - 2 T Butter
 - 1/3 C Honey
 - 1/3 C Brown Sugar
@@ -19,11 +26,12 @@ Granola Bars
 - 1 C Dried Fruit
 - 2 T Wheat Germ
 
-* Method:
+## Method:
+
 1. Preheat oven to 300 F.
-2. Melt butter in a saucepan with honey and brown sugar, and a pinch of salt.
-3. Mix in rolled oats, chopped nuts, dried fruit, and wheat germ.
-4. Press into a parchment-lined 8-inch-square pan.
-5. Bake 30 minutes at 300 F.
-6. Let ool.
-7. Cut into bars.
+1. Melt butter in a saucepan with honey and brown sugar, and a pinch of salt.
+1. Mix in rolled oats, chopped nuts, dried fruit, and wheat germ.
+1. Press into a parchment-lined 8-inch-square pan.
+1. Bake 30 minutes at 300 F.
+1. Let ool.
+1. Cut into bars.

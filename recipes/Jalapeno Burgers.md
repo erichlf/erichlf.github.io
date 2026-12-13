@@ -5,13 +5,20 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - vegan
-  - raw
-  - entree
+- recipes
+- vegan
+- raw
+- entree
+category: recipes
+permalink: /Recipes/Entrees/JalapenoBurgers/
+sort-key: recipes/Entrees/JalapenoBurgers.org
+description: Jalapeno Burgers
+keywords: vegan, raw, entree
+updated: '2020-09-27'
 ---
-Jalapeno Burgers
-* Ingredients:
+
+## Ingredients:
+
 - 1 Jalapeno (finely chopped)
 - 1/2 Onion (finely chopped)
 - 1 C Walnuts (soaked for 4 hours)
@@ -22,8 +29,9 @@ Jalapeno Burgers
 - 1 tsp Sea Salt
 - 1/2 tsp Black Pepper
 
-* Method:
+## Method:
+
 1. Blend walnuts, sun-dried tomatoes, and soaking water in a food blender until mixture has a meat-like consistency.
-2. In a mixing bowl, lightly mix together walnut meat, onions, jalapeno peppers, Braggs, salt and pepper.
-3. Shape into 6 patties.
-4. Dehydrate at 115 degrees for 1 hour.
+1. In a mixing bowl, lightly mix together walnut meat, onions, jalapeno peppers, Braggs, salt and pepper.
+1. Shape into 6 patties.
+1. Dehydrate at 115 degrees for 1 hour.

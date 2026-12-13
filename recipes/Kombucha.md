@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - kombucha
+- recipes
+- kombucha
+category: recipes
+permalink: /Recipes/Kombucha/Kombucha/
+sort-key: recipes/Kombucha/Kombucha.org
+description: Kombucha
+keywords: kombucha
+updated: '2020-09-27'
 ---
-Kombucha
-* Ingredients:
+
+## Ingredients:
+
 - 1 Gal Water
 - 16 g Black Tea
 - 160 g Sugar
@@ -17,12 +24,13 @@ Kombucha
 - 500 ml Kombucha
 - 40 g Sugar
 
-* Method:
+## Method:
+
 1. Boil Water.
-2. Add black tea and sugar.
-3. Let steep until tea is less than 32C (90F).
-4. Add SCOBY from previous batch plus 500 ml of Kombucha from previous batch.
-5. Let ferment one to two weeks.
-6. When it is time to bottle we will save 500 ml of Kombucha and the SCOBY.
-7. Mix 40 g of sugar into kombucha.
-8. Pour into bottles.
+1. Add black tea and sugar.
+1. Let steep until tea is less than 32C (90F).
+1. Add SCOBY from previous batch plus 500 ml of Kombucha from previous batch.
+1. Let ferment one to two weeks.
+1. When it is time to bottle we will save 500 ml of Kombucha and the SCOBY.
+1. Mix 40 g of sugar into kombucha.
+1. Pour into bottles.

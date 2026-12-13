@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - ethiopian
+- recipes
+- ethiopian
+category: recipes
+permalink: /Recipes/CocaCola/
+sort-key: recipes/CocaCola.org
+description: This is Coca Cola's Secret Recipe
+keywords: ethiopian
+updated: '2020-09-27'
 ---
-This is Coca Cola's Secret Recipe
-* Ingredients:
+
+## Ingredients:
+
 - Fluid extract of Coca: 3 drams USP
 - Citric acid: 3 Oz
 - Caffeine: 1 Oz

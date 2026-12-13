@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - soup
+- recipes
+- soup
+category: recipes
+permalink: /Recipes/SoupAndSalad/AsianSoup/
+sort-key: recipes/SoupsAndSalads/AsianSoup.org
+description: Asian Soup
+keywords: soup
+updated: '2020-09-27'
 ---
-Asian Soup
-* Ingredients:
+
+## Ingredients:
+
 - 2 C Bok Choy (chopped)
 - 2 C Napa Cabbage (chopped)
 - 5 Cloves Garlic (minced)
@@ -26,12 +33,13 @@ Asian Soup
 - 2 T Soy Sauce
 - 1/2 C Cilantro (finely chopped)
 
-* Method:
+## Method:
+
 1. Put boc choy, napa cabbage, garlic, ginger root, shitake mushrooms, scallions, water chestnuts, bamboo shoots,
    red bell pepper, pepper flakes and vegetable stock into a large soup pot.
-2. Stir to combine.
-3. Cover and bring to a boil over high heat.
-4. Reduce heat to low and simmer, partally covered for approximtely 10 minutes.
-5. Add bean sprouts, soy sauce and snow peas.
-6. Cook for an additional 4 minutes.
-7. Stir in cilantro and serve hot.
+1. Stir to combine.
+1. Cover and bring to a boil over high heat.
+1. Reduce heat to low and simmer, partally covered for approximtely 10 minutes.
+1. Add bean sprouts, soy sauce and snow peas.
+1. Cook for an additional 4 minutes.
+1. Stir in cilantro and serve hot.

@@ -5,12 +5,19 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - dessert
-  - cookies
+- recipes
+- dessert
+- cookies
+category: recipes
+permalink: /Recipes/Dessert/OatmealRaisinCookies/
+sort-key: recipes/Dessert/OatmealRaisinCookies.org
+description: Oatmeal Raisin Cookies
+keywords: dessert, cookies
+updated: '2020-09-27'
 ---
-Oatmeal Raisin Cookies
-* Ingredients:
+
+## Ingredients:
+
 - 50 g Plant Based Butter
 - 50 g Sugar
 - 1 T Honey or Agave Syrup
@@ -21,11 +28,12 @@ Oatmeal Raisin Cookies
 - 80 g Oats
 - 50 g Raisins
 
-* Method:
+## Method:
+
 1. Preheat oven to 180C.
-2. Cream butter and sugar together until thoroughly mixed.
-3. Mix in egg and add and cinnamon.
-4. In separate bowl mix together all dry ingredients.
-5. Mix together all ingredients.
-6. Form balls and place on greased baking sheet.
-7. Cook for 10-12 minutes on middle rack of oven.
+1. Cream butter and sugar together until thoroughly mixed.
+1. Mix in egg and add and cinnamon.
+1. In separate bowl mix together all dry ingredients.
+1. Mix together all ingredients.
+1. Form balls and place on greased baking sheet.
+1. Cook for 10-12 minutes on middle rack of oven.

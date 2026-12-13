@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - soup
+- recipes
+- soup
+category: recipes
+permalink: /Recipes/SoupAndSalad/PotatoLeekSoup/
+sort-key: recipes/SoupsAndSalads/PotatoLeekSoup.org
+description: Potato Leek Soup
+keywords: soup
+updated: '2020-09-27'
 ---
-Potato Leek Soup
-* Ingredients:
+
+## Ingredients:
+
 - 2 Leeks
 - 1 Onion
 - 2 Potatoes
@@ -18,12 +25,13 @@ Potato Leek Soup
 - 200 ml Unsweetened and Unflavored Plant Based Milk
 - Salt and Pepper (to taste)
 
-* Method:
+## Method:
+
 1. Finely chop onions and leeks.
-2. Peel and dice potatoes.
-3. In a pan heat margarine over low medium heat and saute onion and leek until the or soft.
-4. Boil potatoes in water until they soften.
-5. Remove enough water to have about 750 ml left.
-6. Add vegetable bullion and turn off heat.
-7. Add milk and blend with hand mixer until smooth.
-8. Season with salt and pepper.
+1. Peel and dice potatoes.
+1. In a pan heat margarine over low medium heat and saute onion and leek until the or soft.
+1. Boil potatoes in water until they soften.
+1. Remove enough water to have about 750 ml left.
+1. Add vegetable bullion and turn off heat.
+1. Add milk and blend with hand mixer until smooth.
+1. Season with salt and pepper.

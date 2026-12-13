@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - soup
+- recipes
+- soup
+category: recipes
+permalink: /Recipes/SoupAndSalad/LentilRiceSoup/
+sort-key: recipes/SoupsAndSalads/LentilRiceSoup.org
+description: Lentil Rice Soup
+keywords: soup
+updated: '2020-09-27'
 ---
-Lentil Rice Soup
-* Ingredients:
+
+## Ingredients:
+
 - 2 T Olive Oil
 - 2 T Margarine
 - 1 Onion (chopped)
@@ -21,7 +28,8 @@ Lentil Rice Soup
 - 3 C Water
 - 1 Bay Leaf
 
-* Method:
+## Method:
+
 1. Saute onions in oil and margarine until golden.
-2. Add remaining ingredients and simmer until tender.
-3. Add more water for desired consistency.
+1. Add remaining ingredients and simmer until tender.
+1. Add more water for desired consistency.

@@ -1,0 +1,48 @@
+[site]
+title = "That Stuff I Found Along the Way"
+subtitle = ""
+domain = "https://erichlf.github.io"
+author = "Erich L Foster"
+email = "erichlf AT gmail DOT com"
+description = ""
+timezone = "America/New_York"
+theme = "mdo"
+github = "https://github.com/erichlf"
+default_category = "blog"
+
+[git]
+source_branch = "source"
+html_branch = "main"
+remote = "origin"
+message = "Update published html files, committed by obsidian-page."
+push = false
+
+[comments]
+disqus = "erichfoster"
+duoshuo = ""
+hashover = false
+
+[analytics]
+google = ""
+
+[categories.blog]
+uri_template = "/blog/%y/%m/%d/%t/"
+category_index = true
+show_meta = true
+show_comment = true
+sort_by = "date"
+
+[categories.recipes]
+uri_template = "/recipes/%t/"
+category_index = true
+show_meta = true
+show_comment = true
+sort_by = "date"
+
+[categories.index]
+uri_template = "/"
+category_index = false
+
+[categories.about]
+uri_template = "/about/"
+category_index = false

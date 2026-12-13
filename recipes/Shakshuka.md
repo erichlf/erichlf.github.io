@@ -5,13 +5,20 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - vegan
-  - entree
-  - middle-eastern
+- recipes
+- vegan
+- entree
+- middle eastern
+category: recipes
+permalink: /Recipes/Entrees/Shakshuka/
+sort-key: recipes/Entrees/Shakshuka.org
+description: Vegan Shakshuka
+keywords: vegan, entree, middle eastern
+updated: '2020-09-27'
 ---
-Vegan Shakshuka
-* Ingredients:
+
+## Ingredients:
+
 - 1 T Olive Oil
 - 1/2 C White Onion (diced)
 - 3 cloves garlic (minced)
@@ -29,12 +36,13 @@ Vegan Shakshuka
 - 10 Kalamata Olives (pitted)
 - Fresh Cilantro (chopped)
 
-* Method:
+## Method:
+
 1. Heat olive oil in large sauce pan over medium heat.
-2. Add onion and garlic. Saute for 4-5 minutes, or until translucent.
-3. Add diced tomatoes, tomato paste, honey, salt, paprika, cumin, cayenne,
+1. Add onion and garlic. Saute for 4-5 minutes, or until translucent.
+1. Add diced tomatoes, tomato paste, honey, salt, paprika, cumin, cayenne,
    cinnamon, cardamom, and coriander.
-4. Simmer over medium heat and cook for 2-3 minutes, stirring frequently.
-5. Add chickpeas and olives.
-6. Simmer on medium-low for 15-20 minutes.
-7. Serve with bread, rice, or farro.
+1. Simmer over medium heat and cook for 2-3 minutes, stirring frequently.
+1. Add chickpeas and olives.
+1. Simmer on medium-low for 15-20 minutes.
+1. Serve with bread, rice, or farro.

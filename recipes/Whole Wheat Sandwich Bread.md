@@ -5,14 +5,21 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-25 Tue
 tags:
-  - recipes
-  - vegan
-  - bread
-  - whole
-  - wheat
+- recipes
+- vegan
+- bread
+- whole
+- wheat
+category: recipes
+permalink: /Recipes/Bread/WholeWheatSandwichBread/
+sort-key: recipes/Bread/WholeWheatSandwichBread.org
+description: A soft whole wheat sandwich bread
+keywords: vegan, bread, whole wheat
+updated: '2020-09-27'
 ---
-A soft whole wheat sandwich bread
-* Ingredients:
+
+## Ingredients:
+
 - 450 + 50 g 100% Whole Wheat Flour
 - 150 + 250 ml Pea Milk (or Oat Milk)
 - 3 T Plant Based Butter
@@ -20,11 +27,12 @@ A soft whole wheat sandwich bread
 - 1 T Maple Syrup or Honey
 - 2 tsp Salt
 
-* Method:
+## Method:
+
 1. Prepare the tangzhong by combing 50 g of flour and 250 ml of pea milk in small pot. Simmer on
    medium low while stirring until mixture becomes paste like.
-2. Set aside and let cool until almost room temperature.
-3. Mix all ingredients together and knead.
-4. Place in 12" bread pan and let rise until dough is slightly above rim.
-5. (Optional) Use a lame (or sharp knife) to score top of loaf twice down center about 1/2" apart.
-6. Bake in preheated 350F oven for 35 minutes.
+1. Set aside and let cool until almost room temperature.
+1. Mix all ingredients together and knead.
+1. Place in 12" bread pan and let rise until dough is slightly above rim.
+1. (Optional) Use a lame (or sharp knife) to score top of loaf twice down center about 1/2" apart.
+1. Bake in preheated 350F oven for 35 minutes.

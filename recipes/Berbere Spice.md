@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - ethiopian
+- recipes
+- ethiopian
+category: recipes
+permalink: /Recipes/BerbereSpice/
+sort-key: recipes/BerbereSpice.org
+description: Berbere Spice
+keywords: ethiopian
+updated: '2020-09-27'
 ---
-Berbere Spice
-* Ingredients:
+
+## Ingredients:
+
 - 1 tsp of fenugreek seeds
 - 6 dried chilies
 - 1/2 C Paprika
@@ -24,12 +31,13 @@ Berbere Spice
 - 10 Cloves Garlic
 - 1 tsp Ground Cumin
 
-* Method:
+## Method:
+
 1. In a bowl add all the ground spices.
-2. On low heat a saucepan and toast the fenugreek seeds, cardamom pods, chilies, cloves,
+1. On low heat a saucepan and toast the fenugreek seeds, cardamom pods, chilies, cloves,
    and onion and toast for 2 min.
-3. Remove and let it cool down for few minutes.
-4. Break the cardamom pods and get the seeds.
-5. Discard the stems from the chilies and grind all the toasted spices together.
-6. Toast all the spices together in saucepan for 5 min.
-7. Put in a jar and store.
+1. Remove and let it cool down for few minutes.
+1. Break the cardamom pods and get the seeds.
+1. Discard the stems from the chilies and grind all the toasted spices together.
+1. Toast all the spices together in saucepan for 5 min.
+1. Put in a jar and store.

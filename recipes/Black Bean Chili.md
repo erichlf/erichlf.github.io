@@ -5,12 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2022-03-08 Tue
 tags:
-  - recipes
-  - tex-mex
+- recipes
+- tex-mex
+category: recipes
+permalink: /Recipes/SoupAndSalad/BlackBeanChili/
+sort-key: recipes/SoupsAndSalads/BlackBeanChili.org
+description: Vegetarian Black Bean Chili
+keywords: tex-mex
+updated: '2022-03-08'
 ---
-Vegetarian Black Bean Chili
 
-* Ingredients:
+## Ingredients:
+
 - 28 oz Can of Diced Tomatoes
 - 200 g Black Beans Dried and Prepared
 - 1 C TVP (or any sort of meat crumble you like)
@@ -23,6 +29,7 @@ Vegetarian Black Bean Chili
 - 1 C Water
 - Salt to taste
 
-* Method:
+## Method:
+
 1. In a slow cooker add all ingredients.
-2. Cook on low for about 2 hours.
+1. Cook on low for about 2 hours.

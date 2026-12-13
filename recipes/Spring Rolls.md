@@ -5,14 +5,22 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-25 Tue
 tags:
-  - recipes
-  - vegan
-  - appetizer
-  - vietnamese
+- recipes
+- vegan
+- appetizer
+- vietnamese
+category: recipes
+permalink: /Recipes/Appetizers/SpringRolls/
+sort-key: recipes/Appetizers/SpringRolls.org
+description: Vietnamese Spring Rolls
+keywords: vegan, appetizer, vietnamese
+updated: '2020-09-27'
 ---
-Vietnamese Spring Rolls
-* Ingredients:
-** Peanut Sauce:
+
+## Ingredients:
+
+### Peanut Sauce:
+
 - 1 C of peanut butter
 - 1 C of hot water
 - 1/4 C of soy sauce
@@ -22,7 +30,8 @@ Vietnamese Spring Rolls
 - 1/2 tsp of ground ginger
 - 2-4 T of sugar (depending on what you like, just taste as you go)
 
-** Rolls:
+### Rolls:
+
 - 8 rice paper rounds
 - 100g vermicelli rice noodles
 - 1 C shredded lettuce
@@ -33,7 +42,8 @@ Vietnamese Spring Rolls
 - fresh coriander, chopped
 - garlic chive (optional)
 
-* Method:
+## Method:
+
 1. Mix all peanut sauce together in a small bowl.
-2. Soak rice paper in lukewarm water until they become soft.
-3. Fill rice paper with ingredients like you are making a burrito.
+1. Soak rice paper in lukewarm water until they become soft.
+1. Fill rice paper with ingredients like you are making a burrito.

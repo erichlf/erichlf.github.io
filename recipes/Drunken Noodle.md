@@ -5,12 +5,19 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - entree
-  - thai
+- recipes
+- entree
+- thai
+category: recipes
+permalink: /Recipes/Entrees/DrunkenNoodle/
+sort-key: recipes/Entrees/DrunkenNoodle.org
+description: Drunken Noodle
+keywords: entree, thai
+updated: '2020-09-27'
 ---
-Drunken Noodle
-* Ingredients:
+
+## Ingredients:
+
 - 1 pkg Baked Tofu
 - 1 pkg Fresh Pho Noodle
 - 2 Eggs (leave out to make vegan)
@@ -25,11 +32,12 @@ Drunken Noodle
 - 1 C Vegie Stock
 - 2 T Oil
 
-* Method:
+## Method:
+
 1. Saute Onion, Garlic, and Chilies.
-2. Add Tofu and saute for about 5 minutes.
-3. Add stock, chili sauce, soy sauce, and sugar.
-4. Let boil and then add noodles.
-5. Cook until sauce is reduced.
-6. Make space for eggs and fry the eggs.
-7. Mix everything together.
+1. Add Tofu and saute for about 5 minutes.
+1. Add stock, chili sauce, soy sauce, and sugar.
+1. Let boil and then add noodles.
+1. Cook until sauce is reduced.
+1. Make space for eggs and fry the eggs.
+1. Mix everything together.

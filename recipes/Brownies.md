@@ -5,12 +5,19 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2021-04-22 Thu
 tags:
-  - recipes
-  - vegan
-  - dessert
+- recipes
+- vegan
+- dessert
+category: recipes
+permalink: /Recipes/Dessert/Brownies/
+sort-key: recipes/Dessert/Brownies.org
+description: Fudgy Vegan Brownies
+keywords: vegan, dessert
+updated: '2021-04-22'
 ---
-Fudgy Vegan Brownies
-* Ingredient:
+
+## Ingredient:
+
   - 1/2 C Flour
   - 1 1/4 C Water
   - 2 2/3 C Sugar
@@ -22,7 +29,8 @@ Fudgy Vegan Brownies
   - 1 tsp Baking Powder
   - 3/4 C Chopped Nuts (Optional)
 
-* Method:
+## Method:
+
   - In a saucepan cook the 1/2 C flour water and sugar over low heat. This will
     thicken, the thicker it is the fudgier the brownie. Obviously don't dry
     this out too much.

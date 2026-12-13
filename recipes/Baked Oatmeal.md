@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf@gmail.com
 date: 2021-03-05 Fri
 tags:
-  - recipes
-  - vegan
+- recipes
+- vegan
+category: recipes
+permalink: /Recipes/Breakfast/BakedOatmeal/
+sort-key: recipes/Breakfast/BakedOatmeal.org
+description: A vegan baked oatmeal with berries
+keywords: vegan
+updated: '2021-03-05'
 ---
-A vegan baked oatmeal with berries
-* Ingredients:
+
+## Ingredients:
+
   - 125g Rolled Oats
   - 150g Steel Cut Oats
   - 110g Sugar
@@ -22,7 +29,8 @@ A vegan baked oatmeal with berries
   - Cinnamon (to taste)
   - Brown Sugar (to taste)
 
-* Method:
+## Method:
+
   - Mix all ingredients
   - Place in a greased 8"x8" pan
   - Sprinkle cinnamon and brown sugar of oatmeal mixture

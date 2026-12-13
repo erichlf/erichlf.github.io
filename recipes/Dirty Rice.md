@@ -5,12 +5,19 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - vegan
-  - entree
+- recipes
+- vegan
+- entree
+category: recipes
+permalink: /Recipes/Entrees/DirtyRice/
+sort-key: recipes/Entrees/DirtyRice.org
+description: Dirty Rice
+keywords: vegan, entree
+updated: '2020-09-27'
 ---
-Dirty Rice
-* Ingredients:
+
+## Ingredients:
+
 - 4 T Olive Oil
 - 1 T Plant Based Butter
 - 1 Onion (diced)
@@ -25,12 +32,13 @@ Dirty Rice
 - 1 C Water
 - Salt and Pepper (to taste)
 
-* Method:
+## Method:
+
 1. Heat a 2 qt. sauce pan to high.
-2. Place olive oil and butter in pan.
-3. Saute onion, garlic until translucent.
-4. Add basil, oregano, chili powder, paprika, red pepper and rice.
-5. Saute rice for three minutes, stirring occasionally.
-6. Add broth and water, stir.
-7. Bring to a boil for five minutes.
-8. Reduce heat to low and simmer for 20- 25 minutes or until liquid has evaporated.
+1. Place olive oil and butter in pan.
+1. Saute onion, garlic until translucent.
+1. Add basil, oregano, chili powder, paprika, red pepper and rice.
+1. Saute rice for three minutes, stirring occasionally.
+1. Add broth and water, stir.
+1. Bring to a boil for five minutes.
+1. Reduce heat to low and simmer for 20- 25 minutes or until liquid has evaporated.

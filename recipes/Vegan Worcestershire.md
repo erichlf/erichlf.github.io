@@ -5,11 +5,18 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - vegan
+- recipes
+- vegan
+category: recipes
+permalink: /Recipes/Sauces/VeganWorcestershire/
+sort-key: recipes/Sauces/VeganWorcestershire.org
+description: Vegan Worcestershire
+keywords: vegan
+updated: '2020-09-27'
 ---
-Vegan Worcestershire
-* Ingredients
+
+## Ingredients
+
 - 1/2 C Apple-Cider Vinegar
 - 2 T Soy Sauce
 - 1 T Brown Sugar
@@ -20,7 +27,8 @@ Vegan Worcestershire
 - 1 pinch Ground Cinnamon
 - 1 pinch Black Pepper
 
-* Method:
+## Method:
+
 - Place all ingredients in a medium saucepan.
 - Bring to a boil over medium-high heat.
 - Reduce heat to a simmer and cook until liquid is reduced by half.

@@ -5,12 +5,19 @@ author: Erich L Foster
 email: erichlf AT gmail DOT com
 date: 2020-08-26 Wed
 tags:
-  - recipes
-  - veggie-meat
-  - latino
+- recipes
+- veggie meat
+- latino
+category: recipes
+permalink: /Recipes/Entrees/VeggieTacoMeat/
+sort-key: recipes/VeggieMeats/TacoMeat.org
+description: Veggie Taco Meat
+keywords: veggie meat, lation
+updated: '2020-09-27'
 ---
-Veggie Taco Meat
-* Ingredients:
+
+## Ingredients:
+
 - 1 C T.V.P.
 - 1 1/2 T Chili Powder
 - 1 tsp Cumin
@@ -21,11 +28,12 @@ Veggie Taco Meat
 - 2 tsp Oil
 - salt to taste
 
-* Method:
+## Method:
+
 1. In a large skillet saute onion in oil over medium heat for about 3 minutes.
-2. Add garlic, cook about 1 minute.
-3. In a small saucepan, add T.V.P. to 1 C boiling water.
-4. Quickly add chili powder, cumin, cayenne, and soy sauce; stir until all of the water
+1. Add garlic, cook about 1 minute.
+1. In a small saucepan, add T.V.P. to 1 C boiling water.
+1. Quickly add chili powder, cumin, cayenne, and soy sauce; stir until all of the water
    and spices are absorbed.
-5. Incorporate the T.V.P. mixture with the onions in the skillet.
-6. Add salt to taste.
+1. Incorporate the T.V.P. mixture with the onions in the skillet.
+1. Add salt to taste.

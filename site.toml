@@ -18,9 +18,17 @@ message = "Update published html files, committed by obsidian-page."
 push = false
 
 [comments]
-disqus = "erichfoster"
+disqus = ""
 duoshuo = ""
 hashover = false
+
+[comments.giscus]
+repo = "erichlf/erichlf.github.io"
+repo_id = "MDEwOlJlcG9zaXRvcnkyODg3NzgxNjQ="
+category = "Announcements"
+category_id = "DIC_kwDOETZntM4DNYUf"
+mapping = "pathname"
+reactions_enabled = true
 
 [analytics]
 google = ""

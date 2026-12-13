@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install obsidian-page
-        run: pip install "obsidian-page @ git+https://github.com/erichlf/org-page.python.git@main"
+        run: pip install "obsidian-page @ git+https://github.com/erichlf/obsidian-page.git@main"
       - name: Publish
         run: |
           git config user.name "github-actions[bot]"

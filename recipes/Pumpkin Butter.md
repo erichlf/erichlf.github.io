@@ -3,15 +3,16 @@ share: true
 title: Pumpkin Butter
 author: Erich L Foster
 email: erichlf AT gmail DOT com
-date: 2026-12-20 Wed
+date: 2026-12-20 Sun 
 tags:
 - recipes
+- condiments
 category: recipes
 permalink: /Recipes/PumpkinButter/
 sort-key: recipes/PumpkinButter.org
 description: Yummy Pumpkin Butter
 keywords:
-updated: '2026-12-20'
+updated: '2026-12-21'
 ---
 
 ## Ingredients

@@ -122,6 +122,7 @@
     "media/css/prettify.css",
     "media/img/search.png",
     "media/js/main.js",
+    "media/js/theme-toggle.js",
     "recipes/index.html",
     "rss.xml",
     "tags/appetizer/index.html",

@@ -6,6 +6,18 @@
     <meta name="author" content="Erich L Foster" />
     <meta name="description" content="Carob Spirulina Bars" />
     <meta name="keywords" content="vegan, dessert" />
+    <script>
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem("mdo-theme");
+        } catch (e) {}
+        if (stored !== "dark" && stored !== "light") {
+          stored = "light";
+        }
+        document.documentElement.setAttribute("data-theme", stored);
+      })();
+    </script>
     <link rel="stylesheet" href="/media/css/main.css" type="text/css">
     <link rel="stylesheet" href="/media/css/prettify.css" type="text/css">
   </head>
@@ -87,5 +99,7 @@ prepared baking pan, flattening to make 3/4 – to 1-inch bars.</li>
       </div>
     </div>
 
+    <button type="button" class="theme-toggle" hidden aria-label="Toggle dark mode" aria-pressed="false"></button>
+    <script src="/media/js/theme-toggle.js"></script>
   </body>
 </html>

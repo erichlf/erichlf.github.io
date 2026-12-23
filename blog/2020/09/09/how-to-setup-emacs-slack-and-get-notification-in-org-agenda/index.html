@@ -6,6 +6,18 @@
     <meta name="author" content="Erich L Foster" />
     <meta name="description" content="How I got emacs-slack to work with org-agenda and stop worrying" />
     <meta name="keywords" content=":slack:org-agenda:emacs:" />
+    <script>
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem("mdo-theme");
+        } catch (e) {}
+        if (stored !== "dark" && stored !== "light") {
+          stored = "light";
+        }
+        document.documentElement.setAttribute("data-theme", stored);
+      })();
+    </script>
     <link rel="stylesheet" href="/media/css/main.css" type="text/css">
     <link rel="stylesheet" href="/media/css/prettify.css" type="text/css">
   </head>
@@ -192,5 +204,7 @@ are using <code>T</code> on in org-agenda isn't a slack item.</p>
       </div>
     </div>
 
+    <button type="button" class="theme-toggle" hidden aria-label="Toggle dark mode" aria-pressed="false"></button>
+    <script src="/media/js/theme-toggle.js"></script>
   </body>
 </html>

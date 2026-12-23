@@ -6,6 +6,18 @@
     <meta name="author" content="Erich L Foster" />
     <meta name="description" content="Getting and updating the status of dd in bash" />
     <meta name="keywords" content=":dd:linux:bash:" />
+    <script>
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem("mdo-theme");
+        } catch (e) {}
+        if (stored !== "dark" && stored !== "light") {
+          stored = "light";
+        }
+        document.documentElement.setAttribute("data-theme", stored);
+      })();
+    </script>
     <link rel="stylesheet" href="/media/css/main.css" type="text/css">
     <link rel="stylesheet" href="/media/css/prettify.css" type="text/css">
   </head>
@@ -101,5 +113,7 @@ in many lines of output. So, it's up to you what you want here.</p>
       </div>
     </div>
 
+    <button type="button" class="theme-toggle" hidden aria-label="Toggle dark mode" aria-pressed="false"></button>
+    <script src="/media/js/theme-toggle.js"></script>
   </body>
 </html>

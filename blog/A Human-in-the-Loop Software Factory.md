@@ -119,3 +119,7 @@ The factory dashboard is a small local page served from `~/.factory` by a Python
 *Figure 3. The Usage page aggregates every job. It breaks down cost by stage and ticket, token totals by type, and average time per stage, with a separate average that excludes peer review waits.*
 
 Each time the foreman changes stage, it appends a session entry to the job. `usage.py` reads token counts and cost from the OpenCode database, rolls subagent sessions into the stage that launched them, and writes `usage.json` and `durations.json`. The Usage page turns those files into the charts above. That makes the cost of each stage and the time spent waiting for review visible, which helps when tuning models, concurrency, or review capacity.
+
+## Credits
+
+Several skills in my dotfiles are adapted from work by Matt Pocock and Poteto. `grilling` and `tdd` come from [Matt Pocock's skills](https://github.com/mattpocock/skills). `unslop` comes from [Poteto's pstack](https://github.com/cursor/plugins/tree/main/pstack), and `deslop` comes from the companion [Cursor Team Kit](https://github.com/cursor/plugins/tree/main/cursor-team-kit) that pstack uses. The `ponytail` skill comes from [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail).

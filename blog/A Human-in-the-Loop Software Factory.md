@@ -19,12 +19,42 @@ updated: '2026-12-22'
 
 ## The loop
 
-The factory is a skill for OpenCode that carries one software ticket through a fixed loop:
+The factory lives in my [dotfiles](https://github.com/erichlf/dotfiles) under `home/dot-opencode/skills/factory`. It is an OpenCode skill that carries one software ticket through a fixed loop:
 
-```text
-intake -> spec -> plan -> implement -> check -> review -> peer-review -> done
-                  ^_________|_________|_____________|
+```mermaid
+flowchart LR
+    intake --> spec --> plan --> implement --> check --> review
+    review --> peer_review["peer-review"] --> done
+    check -- fail --> implement
+    review -- change requests --> implement
+    peer_review -- rework --> implement
 ```
+
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>
+  mermaid.initialize({
+    startOnLoad: false,
+    theme: "base",
+    themeVariables: {
+      fontFamily: "Menlo, Monaco, monospace",
+      fontSize: "14px",
+      primaryColor: "#ffffff",
+      primaryTextColor: "#333333",
+      primaryBorderColor: "#999999",
+      lineColor: "#666666",
+      secondaryColor: "#f5f5f5",
+      tertiaryColor: "#ffffff"
+    },
+    flowchart: { useMaxWidth: true, htmlLabels: false, nodeSpacing: 24, rankSpacing: 32 }
+  });
+  document.querySelectorAll("pre.src-mermaid").forEach(pre => {
+    const div = document.createElement("div");
+    div.className = "mermaid";
+    div.textContent = pre.textContent;
+    pre.replaceWith(div);
+  });
+  mermaid.run({ querySelector: ".mermaid" });
+</script>
 
 A foreman session runs the loop. It handles intake and peer review itself, writes each stage change to the job's `state.json`, and launches a subagent for spec, plan, implement, check, and internal review. Each subagent loads a smaller skill for its stage and works on its own branch. The dashboard reads the same job files and shows where every ticket stands.
 

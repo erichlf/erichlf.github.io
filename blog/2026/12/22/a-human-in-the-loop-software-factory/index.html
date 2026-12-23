@@ -121,6 +121,8 @@
 <p><img src="/assets/blog/2026/12/22/a-human-in-the-loop-software-factory/factory-usage.png" alt="Usage page showing cost by stage and ticket, token breakdown, average time by stage, and quota bar"></p>
 <p><em>Figure 3. The Usage page aggregates every job. It breaks down cost by stage and ticket, token totals by type, and average time per stage, with a separate average that excludes peer review waits.</em></p>
 <p>Each time the foreman changes stage, it appends a session entry to the job. <code>usage.py</code> reads token counts and cost from the OpenCode database, rolls subagent sessions into the stage that launched them, and writes <code>usage.json</code> and <code>durations.json</code>. The Usage page turns those files into the charts above. That makes the cost of each stage and the time spent waiting for review visible, which helps when tuning models, concurrency, or review capacity.</p>
+<h2 id="credits">Credits</h2>
+<p>Several skills in my dotfiles are adapted from work by Matt Pocock and Poteto. <code>grilling</code> and <code>tdd</code> come from <a href="https://github.com/mattpocock/skills">Matt Pocock's skills</a>. <code>unslop</code> comes from <a href="https://github.com/cursor/plugins/tree/main/pstack">Poteto's pstack</a>, and <code>deslop</code> comes from the companion <a href="https://github.com/cursor/plugins/tree/main/cursor-team-kit">Cursor Team Kit</a> that pstack uses. The <code>ponytail</code> skill comes from <a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a>.</p>
 
 </div>
 </div>

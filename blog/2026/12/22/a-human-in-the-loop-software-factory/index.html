@@ -45,10 +45,39 @@
 <div class="post">
 <h1>A Human-in-the-Loop Software Factory</h1>
 <h2 id="the-loop">The loop</h2>
-<p>The factory is a skill for OpenCode that carries one software ticket through a fixed loop:</p>
-<pre class="src src-text">intake -&gt; spec -&gt; plan -&gt; implement -&gt; check -&gt; review -&gt; peer-review -&gt; done
-                  ^_________|_________|_____________|
+<p>The factory lives in my <a href="https://github.com/erichlf/dotfiles">dotfiles</a> under <code>home/dot-opencode/skills/factory</code>. It is an OpenCode skill that carries one software ticket through a fixed loop:</p>
+<pre class="src src-mermaid">flowchart LR
+    intake --&gt; spec --&gt; plan --&gt; implement --&gt; check --&gt; review
+    review --&gt; peer_review[&quot;peer-review&quot;] --&gt; done
+    check -- fail --&gt; implement
+    review -- change requests --&gt; implement
+    peer_review -- rework --&gt; implement
 </pre>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>
+  mermaid.initialize({
+    startOnLoad: false,
+    theme: "base",
+    themeVariables: {
+      fontFamily: "Menlo, Monaco, monospace",
+      fontSize: "14px",
+      primaryColor: "#ffffff",
+      primaryTextColor: "#333333",
+      primaryBorderColor: "#999999",
+      lineColor: "#666666",
+      secondaryColor: "#f5f5f5",
+      tertiaryColor: "#ffffff"
+    },
+    flowchart: { useMaxWidth: true, htmlLabels: false, nodeSpacing: 24, rankSpacing: 32 }
+  });
+  document.querySelectorAll("pre.src-mermaid").forEach(pre => {
+    const div = document.createElement("div");
+    div.className = "mermaid";
+    div.textContent = pre.textContent;
+    pre.replaceWith(div);
+  });
+  mermaid.run({ querySelector: ".mermaid" });
+</script>
 <p>A foreman session runs the loop. It handles intake and peer review itself, writes each stage change to the job's <code>state.json</code>, and launches a subagent for spec, plan, implement, check, and internal review. Each subagent loads a smaller skill for its stage and works on its own branch. The dashboard reads the same job files and shows where every ticket stands.</p>
 <h2 id="stages-and-skills">Stages and skills</h2>
 <p>The factory skill is mostly orchestration. The workflow comes from the skills each stage loads.</p>

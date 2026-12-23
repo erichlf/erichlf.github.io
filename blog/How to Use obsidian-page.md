@@ -16,6 +16,8 @@ keywords: obsidian, markdown, static site, python
 updated: '2026-12-13'
 ---
 
+**TL;DR:** [obsidian-page](https://github.com/erichlf/obsidian-page) is a Python CLI that builds a static site straight from an Obsidian vault. It keeps the org-page themes, URLs, indexes, RSS feed, and two-branch GitHub Pages publish flow. This site is built with it.
+
 Note: I am using Linux, and the commands below assume a Unix shell and git.
 
 This site started on org-page. I wrote posts in org-mode, org-page turned them into HTML, and a second branch held the result. Then I moved my notes to Obsidian. I did not want to keep Emacs around just to publish the site, so I wrote `obsidian-page`. It reads the vault directly, and the output still uses the org-page themes, URLs, indexes, RSS feed, and two-branch publish flow. This post is built with it.

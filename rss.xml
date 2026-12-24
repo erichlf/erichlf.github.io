@@ -4,10 +4,17 @@
     <title>That Stuff I Found Along the Way</title>
     <link>https://erichlf.github.io</link>
     <description></description>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 -0500</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 -0500</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 -0500</lastBuildDate>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>obsidian-page static site generator (https://github.com/erichlf/obsidian-page)</generator>
+    <item>
+      <title>Hooray Bacon</title>
+      <link>https://erichlf.github.io/Recipes/Breakfast/Hooray Bacon/</link>
+      <description><![CDATA[Hooray Foods Bacon]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 -0500</pubDate>
+      <guid>https://erichlf.github.io/Recipes/Breakfast/Hooray Bacon/</guid>
+    </item>
     <item>
       <title>A Human-in-the-Loop Software Factory</title>
       <link>https://erichlf.github.io/blog/2026/12/22/a-human-in-the-loop-software-factory/</link>
@@ -70,13 +77,6 @@
       <description><![CDATA[A vegan baked oatmeal with berries]]></description>
       <pubDate>Fri, 05 Mar 2021 00:00:00 -0500</pubDate>
       <guid>https://erichlf.github.io/Recipes/Breakfast/BakedOatmeal/</guid>
-    </item>
-    <item>
-      <title>Speed Up Spacemacs using Emacs as a Daemon</title>
-      <link>https://erichlf.github.io/blog/2020/12/09/speed-up-spacemacs-using-emacs-as-a-daemon/</link>
-      <description><![CDATA[How to speed up Spacemacs using emacs in daemon mode on Ubuntu]]></description>
-      <pubDate>Wed, 09 Dec 2020 00:00:00 -0500</pubDate>
-      <guid>https://erichlf.github.io/blog/2020/12/09/speed-up-spacemacs-using-emacs-as-a-daemon/</guid>
     </item>
   </channel>
 </rss>
